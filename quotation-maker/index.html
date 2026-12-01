@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quotation Maker – Free Quotation Format &amp; Estimate Template</title>
+<meta name="description" content="Create a quotation or estimate online: line items, discount, Tax/VAT/GST, deposit and live totals. Free, no sign-up. Print or save as an A4 PDF.">
+<link rel="canonical" href="https://oguzhanbilgi.github.io/quotation-maker/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2563eb">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ObAppStudio">
+<meta property="og:title" content="Free Quotation Maker – Quotation Format &amp; Estimate Template">
+<meta property="og:description" content="Build a quotation with line items, discount, tax and deposit, see live totals and print a clean A4 quote. Free and private: nothing is uploaded.">
+<meta property="og:url" content="https://oguzhanbilgi.github.io/quotation-maker/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Quotation Maker",
+  "url": "https://oguzhanbilgi.github.io/quotation-maker/",
+  "description": "Free browser tool for making quotations and estimates with line items, discount, tax, deposit and live totals, printable as an A4 page or PDF.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "publisher": { "@type": "Organization", "name": "ObAppStudio", "url": "https://oguzhanbilgi.github.io/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Is this quotation maker free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. There is no sign-up, no watermark and no limit on how many quotes you print. Everything runs in your browser." } },
+    { "@type": "Question", "name": "What is the difference between a quotation and an estimate?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A quotation is usually a fixed price for a clearly defined job, valid until a stated date. An estimate is an approximate price that may change once the work is better known. Many businesses use the words interchangeably, so say clearly on the document which one you mean." } },
+    { "@type": "Question", "name": "What is the difference between a quotation and an invoice?",
+      "acceptedAnswer": { "@type": "Answer", "text": "A quotation is sent before the work, to offer a price. An invoice is sent after the work or sale, to request payment. Once a client accepts your quote, you can use the same line items for the invoice." } },
+    { "@type": "Question", "name": "How is tax calculated on the quotation?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The discount is taken off the subtotal first, then the Tax / VAT / GST percentage is applied to the discounted amount. The deposit is worked out from the final total, and the balance is the total minus the deposit." } },
+    { "@type": "Question", "name": "How do I save the quotation as a PDF?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Click Print / Save as PDF and choose Save as PDF as the printer. The form is hidden and only the A4 quotation is printed." } },
+    { "@type": "Question", "name": "Can I add my logo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "This free web tool keeps the layout simple and has no logo upload. The VeloQuote Android app's Pro version adds your logo and a full letterhead to PDF quotes." } },
+    { "@type": "Question", "name": "Is my quote data stored anywhere?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Only in your own browser's local storage, so a refresh does not lose your work. Nothing is sent to a server. Press Clear to remove it." } }
+  ]
+}
+</script>
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--surface-2:#eef1f4;--text:#14171c;--muted:#5b6472;--border:#d9dee5;--accent:#2563eb;--accent-ink:#fff;--accent-soft:#eaf1fe;--danger:#b42318;--radius:12px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--surface:#161b22;--surface-2:#202833;--text:#e6e9ee;--muted:#9aa4b2;--border:#2e3742;--accent:#60a5fa;--accent-ink:#06152b;--accent-soft:#132339;--danger:#f97066}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.topbar{background:var(--surface);border-bottom:1px solid var(--border)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--text);text-decoration:none}
+.topnav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.topnav a{color:var(--muted);text-decoration:none}
+.topnav a:hover{color:var(--accent)}
+h1{font-size:clamp(1.55rem,4.6vw,2.15rem);line-height:1.2;margin:18px 0 6px}
+.lede{margin:0 0 6px;color:var(--muted);max-width:72ch}
+.privacy{display:flex;gap:6px;align-items:flex-start;font-size:13px;color:var(--muted);margin:0 0 14px}
+.privacy svg{flex:none;margin-top:2px}
+.tool{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.tool{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.preview-col{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
+.grid2{display:grid;gap:10px 12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:520px){.grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.grid3{display:grid;gap:10px 12px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media (min-width:520px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.full{grid-column:1/-1}
+label,.label{font-size:14px;font-weight:600}
+.hint{font-size:12.5px;color:var(--muted);font-weight:400}
+input,select,textarea{font:inherit;font-size:16px;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:72px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font:inherit;font-size:15px;font-weight:600;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.msg{color:var(--danger);font-size:14px;margin:8px 0 0;min-height:1.2em}
+.items{display:flex;flex-direction:column;gap:10px;margin:0 0 10px;padding:0;list-style:none}
+.item{border:1px solid var(--border);border-radius:10px;padding:10px;background:var(--bg)}
+.item-top{display:flex;align-items:flex-end;gap:8px;margin-bottom:8px}
+.item-top .field{flex:1}
+.item-nums{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (min-width:420px){.item-nums{grid-template-columns:minmax(0,.8fr) minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1.2fr)}}
+.amt output{display:flex;align-items:center;min-height:44px;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.remove{flex:none;min-width:44px;padding:6px 10px}
+.totals{border-top:1px solid var(--border);margin-top:4px;padding-top:10px;font-variant-numeric:tabular-nums}
+.totals div{display:flex;justify-content:space-between;gap:10px;padding:2px 0;font-size:15px}
+.totals .grand{font-weight:800;font-size:17px;border-top:1px solid var(--border);margin-top:4px;padding-top:6px}
+.preview-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.preview-head h2{font-size:1.05rem;margin:0}
+.paper{background:#fff;color:#111;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 1px rgba(0,0,0,.06);padding:20px;font-size:13.5px;line-height:1.45;overflow-x:auto}
+@media (max-width:480px){.paper{padding:14px}}
+.cta{background:var(--accent-soft);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin:16px 0 0}
+.cta h2{font-size:1.15rem;margin:0 0 6px;line-height:1.3}
+.cta p{margin:0 0 8px}
+.cta ul{margin:6px 0 12px;padding-left:20px}
+.cta li{margin:3px 0}
+.fine{font-size:13px;color:var(--muted)}
+.content{max-width:760px;margin:36px auto 0}
+.content h2{font-size:1.35rem;line-height:1.3;margin:30px 0 8px}
+.content h3{font-size:1.05rem;margin:20px 0 4px}
+.content p{margin:0 0 12px}
+.content li{margin:4px 0}
+.tbl-wrap{overflow-x:auto;margin:0 0 12px}
+.sample-tbl{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--surface)}
+.sample-tbl th,.sample-tbl td{border:1px solid var(--border);padding:6px 8px;text-align:left}
+.sample-tbl td.n,.sample-tbl th.n{text-align:right;white-space:nowrap}
+.end-cta{max-width:760px;margin:28px auto 0}
+.site-footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 0 32px;font-size:14px;color:var(--muted)}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
+.site-footer p{margin:4px 0}
+/* quotation document */
+.q-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;border-bottom:2px solid #111;padding-bottom:12px;margin-bottom:14px}
+.q-biz{font-size:18px;font-weight:800;margin:0 0 2px}
+.q-contact{font-size:12px;color:#444}
+.q-title{font-size:22px;font-weight:800;letter-spacing:.1em;text-align:right;margin:0 0 4px}
+.q-meta{border-collapse:collapse;font-size:12.5px;margin-left:auto}
+.q-meta th{text-align:left;color:#555;font-weight:600;padding:1px 10px 1px 0}
+.q-meta td{text-align:right;padding:1px 0}
+.q-to{margin:0 0 14px}
+.q-to .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#666}
+.q-to .who{font-size:15px;font-weight:700}
+.q-items{width:100%;border-collapse:collapse;font-size:12.5px}
+.q-items th{background:#eef1f4;text-align:left;padding:6px 6px;border-bottom:1px solid #bbb;font-weight:700}
+.q-items td{padding:6px 6px;border-bottom:1px solid #e2e2e2;vertical-align:top;overflow-wrap:anywhere}
+.q-items .n{text-align:right;white-space:nowrap}
+.q-items .idx{width:26px;color:#666}
+.q-totals{width:min(100%,290px);margin:10px 0 0 auto;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.q-totals th{text-align:left;font-weight:500;padding:3px 0;color:#333}
+.q-totals td{text-align:right;padding:3px 0;white-space:nowrap}
+.q-totals .grand th,.q-totals .grand td{border-top:2px solid #111;font-weight:800;font-size:15px;padding-top:6px;color:#111}
+.q-totals .dep th,.q-totals .dep td{border-top:1px solid #ccc}
+.q-notes{margin-top:18px;font-size:12.5px}
+.q-notes h4{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#555;margin:0 0 4px}
+.q-notes p{margin:0;white-space:pre-wrap}
+.q-sign{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px;font-size:11.5px;color:#333;break-inside:avoid;page-break-inside:avoid}
+.q-sign div{border-top:1px solid #111;padding-top:4px}
+.ph{color:#9aa0a6}
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:#fff!important;color:#000!important}
+  .no-print{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .tool{display:block}
+  .preview-col{border:0!important;padding:0!important;background:none!important;position:static!important;max-height:none!important;overflow:visible!important}
+  .paper{box-shadow:none;border-radius:0;padding:0;overflow:visible;font-size:12.5px}
+  .q-items tr{break-inside:avoid;page-break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="topbar no-print">
+  <div class="wrap">
+    <a class="brand" href="/">ObAppStudio</a>
+    <nav class="topnav" aria-label="Free tools">
+      <a href="/rent-receipt-generator/">Rent receipts</a>
+      <a href="/quotation-maker/" aria-current="page">Quotations</a>
+      <a href="/inspection-checklist/">Inspection checklists</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="no-print">
+    <h1>Quotation Maker – Free Quotation &amp; Estimate Template</h1>
+    <p class="lede">Add your line items, discount, tax and deposit. Totals update as you type, and you can print a clean A4 quotation or save it as a PDF.</p>
+    <p class="privacy"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Private: everything stays in your browser. No sign-up, no cookies, no analytics or trackers. Your entries are kept in this browser's local storage until you press Clear.</span></p>
+    <noscript><p class="msg">This tool needs JavaScript to calculate totals.</p></noscript>
+  </div>
+
+  <section class="tool" aria-label="Quotation maker">
+    <form id="form" class="panel no-print" autocomplete="off" novalidate>
+      <fieldset>
+        <legend>Your business</legend>
+        <div class="grid2">
+          <div class="field full"><label for="biz">Business name</label><input id="biz" name="biz" maxlength="120" placeholder="e.g. Sharp Edge Renovations"></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" maxlength="40"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" maxlength="120"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Quote details</legend>
+        <div class="grid2">
+          <div class="field full"><label for="client">Client name</label><input id="client" name="client" maxlength="120" placeholder="e.g. Anna Green"></div>
+          <div class="field"><label for="qno">Quote number</label><input id="qno" name="qno" maxlength="30"></div>
+          <div class="field"><label for="currency">Currency</label><select id="currency" name="currency"></select></div>
+          <div class="field"><label for="qdate">Date</label><input id="qdate" name="qdate" type="date"></div>
+          <div class="field"><label for="valid">Valid until</label><input id="valid" name="valid" type="date"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Line items</legend>
+        <ol class="items" id="items"></ol>
+        <button type="button" class="btn small" id="addItem">+ Add item</button>
+      </fieldset>
+
+      <fieldset>
+        <legend>Discount, tax and deposit</legend>
+        <div class="grid3">
+          <div class="field"><label for="disc">Discount %</label><input id="disc" name="disc" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="0"></div>
+          <div class="field"><label for="tax">Tax / VAT / GST %</label><input id="tax" name="tax" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="0"></div>
+          <div class="field"><label for="taxName">Tax name on quote</label><select id="taxName" name="taxName"><option>Tax</option><option>VAT</option><option>GST</option><option>Sales tax</option><option>IVA</option></select></div>
+          <div class="field"><label for="depType">Deposit</label><select id="depType" name="depType"><option value="none">No deposit</option><option value="percent">% of total</option><option value="fixed">Fixed amount</option></select></div>
+          <div class="field"><label for="depVal">Deposit value</label><input id="depVal" name="depVal" type="number" inputmode="decimal" min="0" step="any" placeholder="0" disabled></div>
+        </div>
+        <div class="totals" id="totals" aria-live="polite"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Notes and terms</legend>
+        <div class="field"><label for="notes" class="hint">Shown at the bottom of the quote (payment terms, what is included, start date…)</label>
+          <textarea id="notes" name="notes" rows="4" maxlength="2000"></textarea></div>
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" class="btn primary" data-print><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print / Save as PDF</button>
+        <button type="button" class="btn" id="clear">Clear</button>
+      </div>
+      <p class="msg" id="msg" role="alert"></p>
+    </form>
+
+    <section class="panel preview-col" aria-labelledby="previewTitle">
+      <div class="preview-head no-print">
+        <h2 id="previewTitle">Preview</h2>
+        <button type="button" class="btn small primary" data-print>Print / Save as PDF</button>
+      </div>
+      <div id="out" class="paper"></div>
+      <aside class="cta no-print" aria-label="VeloQuote app">
+        <h2>Quote from the job site with VeloQuote</h2>
+        <p>VeloQuote is our Android quote maker: save the services you quote often, add job-site photos, let your client sign on your phone and share the PDF by WhatsApp or email.</p>
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mobilefactory.veloquote&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dquotation_tool"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Get it on Google Play</a>
+      </aside>
+    </section>
+  </section>
+
+  <article class="content no-print">
+    <h2>What is a quotation?</h2>
+    <p>A quotation (or quote) is a document you send a client before doing the work, telling them what you will do and what it will cost. A clear quote helps the client say yes quickly and avoids arguments later, because the scope and price are written down before the job starts. Contractors, cleaners, designers, IT technicians, caterers and most other service businesses send them every week.</p>
+
+    <h2>What to include in a quotation format</h2>
+    <ul>
+      <li><strong>Your business details</strong> – name, phone and email, so the client can reply.</li>
+      <li><strong>Client name</strong> – and the job address if it is different.</li>
+      <li><strong>Quote number and date</strong> – numbering (for example Q-2026-014) makes it easy to find the quote when the client calls back.</li>
+      <li><strong>Valid until</strong> – material prices and your schedule change, so give the quote an expiry date, often 14 or 30 days.</li>
+      <li><strong>Line items</strong> – a description, quantity, unit (hours, m², pieces) and unit price for each part of the job.</li>
+      <li><strong>Discount, tax and total</strong> – show each step so the client can follow the maths.</li>
+      <li><strong>Deposit and balance</strong> – if you need money up front, state the deposit and what remains.</li>
+      <li><strong>Notes and terms</strong> – what is included and excluded, payment terms, and the expected start date.</li>
+    </ul>
+
+    <h2>Sample quotation</h2>
+    <p>Here is how the totals work on a small bathroom repaint, with a 10% discount, 18% tax and a 30% deposit:</p>
+    <div class="tbl-wrap">
+      <table class="sample-tbl">
+        <thead><tr><th>Description</th><th class="n">Qty</th><th>Unit</th><th class="n">Unit price</th><th class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Labour – prepare and paint walls</td><td class="n">2.5</td><td>days</td><td class="n">40.00</td><td class="n">100.00</td></tr>
+          <tr><td>Moisture-resistant paint</td><td class="n">1</td><td>set</td><td class="n">199.99</td><td class="n">199.99</td></tr>
+          <tr><td colspan="4">Subtotal</td><td class="n">299.99</td></tr>
+          <tr><td colspan="4">Discount (10%)</td><td class="n">−30.00</td></tr>
+          <tr><td colspan="4">Tax (18% of 269.99)</td><td class="n">48.60</td></tr>
+          <tr><td colspan="4"><strong>Total</strong></td><td class="n"><strong>318.59</strong></td></tr>
+          <tr><td colspan="4">Deposit (30%)</td><td class="n">95.58</td></tr>
+          <tr><td colspan="4">Balance</td><td class="n">223.01</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The quotation maker above follows the same order: subtotal, then discount, then tax on the discounted amount, then the deposit taken from the final total.</p>
+
+    <h2>Tips for quotes that get accepted</h2>
+    <ul>
+      <li>Send the quote while the client still remembers your visit; same day is ideal.</li>
+      <li>Split the job into clear lines instead of one lump sum, so the client sees what they are paying for.</li>
+      <li>Use units the client understands, such as hours, square metres or rooms.</li>
+      <li>Write what is not included (for example skip hire or parking), to prevent surprises.</li>
+      <li>Ask for a deposit on larger jobs or when you buy materials in advance.</li>
+      <li>Follow up a few days later if you have not heard back, and again before the quote expires.</li>
+    </ul>
+
+    <h2>Frequently asked questions</h2>
+    <h3>Is this quotation maker free?</h3>
+    <p>Yes. There is no sign-up, no watermark and no limit on how many quotes you print. Everything runs in your browser.</p>
+    <h3>What is the difference between a quotation and an estimate?</h3>
+    <p>A quotation is usually a fixed price for a clearly defined job, valid until a stated date. An estimate is an approximate price that may change once the work is better known. Many businesses use the words interchangeably, so say clearly on the document which one you mean.</p>
+    <h3>What is the difference between a quotation and an invoice?</h3>
+    <p>A quotation is sent before the work, to offer a price. An invoice is sent after the work or sale, to request payment. Once a client accepts your quote, you can use the same line items for the invoice.</p>
+    <h3>How is tax calculated on the quotation?</h3>
+    <p>The discount is taken off the subtotal first, then the Tax / VAT / GST percentage is applied to the discounted amount. The deposit is worked out from the final total, and the balance is the total minus the deposit.</p>
+    <h3>How do I save the quotation as a PDF?</h3>
+    <p>Click Print / Save as PDF and choose Save as PDF as the printer. The form is hidden and only the A4 quotation is printed.</p>
+    <h3>Can I add my logo?</h3>
+    <p>This free web tool keeps the layout simple and has no logo upload. The VeloQuote Android app's Pro version adds your logo and a full letterhead to PDF quotes.</p>
+    <h3>Is my quote data stored anywhere?</h3>
+    <p>Only in your own browser's local storage, so a refresh does not lose your work. Nothing is sent to a server. Press Clear to remove it.</p>
+  </article>
+
+  <aside class="cta end-cta no-print" aria-label="VeloQuote app for Android">
+    <h2>VeloQuote: estimates and quotes as PDF on your phone</h2>
+    <p>If you quote every week, VeloQuote for Android works offline and adds what a web form cannot:</p>
+    <ul>
+      <li>Saved catalog of the services and materials you quote often, added with one tap</li>
+      <li>Job-site photos with captions in a Photos section of the PDF</li>
+      <li>Client acceptance: your client signs on your phone and the signature appears on the PDF</li>
+      <li>Deposit and balance, as a percentage or a fixed amount, in the PDF and the WhatsApp message</li>
+      <li>Status tracking (draft, sent, accepted, rejected) with pending and won totals and your win rate</li>
+      <li>Phone reminders to follow up on sent quotes and before they expire</li>
+      <li>No account needed: quotes, photos and client details stay on your phone</li>
+    </ul>
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mobilefactory.veloquote&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dquotation_tool"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Get it on Google Play</a>
+    <p class="fine">Free to download. Creating quotes is unlimited in the free version, which includes 3 PDF exports and shows ads; Pro adds unlimited PDFs, your logo and letterhead.</p>
+  </aside>
+</main>
+
+<footer class="site-footer no-print">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="/">ObAppStudio home</a>
+      <a href="/rent-receipt-generator/">Free rent receipt generator</a>
+      <a href="/inspection-checklist/">Free inspection checklist</a>
+      <a href="https://oguzhanbilgi.github.io/obappstudio-legal/veloquote-privacy.html">VeloQuote privacy policy</a>
+    </nav>
+    <p>Contact: <a href="mailto:oguzhanbilgidev@gmail.com">oguzhanbilgidev@gmail.com</a></p>
+    <p>© 2026 ObAppStudio</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+'use strict';
+/* PURE:START */
+var CURRENCIES = {
+  INR: { name: 'Indian Rupee', locale: 'en-IN' }, USD: { name: 'US Dollar' }, GBP: { name: 'British Pound', locale: 'en-GB' },
+  EUR: { name: 'Euro', locale: 'en-IE' }, PKR: { name: 'Pakistani Rupee' }, BDT: { name: 'Bangladeshi Taka' },
+  NGN: { name: 'Nigerian Naira' }, PHP: { name: 'Philippine Peso' }, ZAR: { name: 'South African Rand' },
+  AUD: { name: 'Australian Dollar' }, CAD: { name: 'Canadian Dollar' }, MXN: { name: 'Mexican Peso' },
+  BRL: { name: 'Brazilian Real' }, TRY: { name: 'Turkish Lira' }
+};
+function round2(x) { return Math.round((x + (x >= 0 ? Number.EPSILON : -Number.EPSILON)) * 100) / 100; }
+function num(v) { var n = Number(v); return isFinite(n) ? n : 0; }
+function clamp(n, lo, hi) { return Math.min(hi, Math.max(lo, n)); }
+/* items: [{qty, price}], depositType: 'none' | 'percent' | 'fixed' */
+function calcQuote(items, discountPct, taxPct, depositType, depositValue) {
+  var lines = items.map(function (it) { return round2(Math.max(0, num(it.qty)) * Math.max(0, num(it.price))); });
+  var subtotal = round2(lines.reduce(function (a, b) { return a + b; }, 0));
+  var dPct = clamp(num(discountPct), 0, 100), tPct = clamp(num(taxPct), 0, 100);
+  var discount = round2(subtotal * dPct / 100);
+  var taxable = round2(subtotal - discount);
+  var tax = round2(taxable * tPct / 100);
+  var total = round2(taxable + tax);
+  var deposit = 0;
+  if (depositType === 'percent') deposit = round2(total * clamp(num(depositValue), 0, 100) / 100);
+  else if (depositType === 'fixed') deposit = Math.min(total, round2(Math.max(0, num(depositValue))));
+  return { lines: lines, subtotal: subtotal, discountPct: dPct, discount: discount, taxable: taxable, taxPct: tPct, tax: tax, total: total, deposit: deposit, balance: round2(total - deposit) };
+}
+var fmtCache = {};
+function formatMoney(amount, code) {
+  var n = Number(amount) || 0;
+  try {
+    if (!fmtCache[code]) fmtCache[code] = new Intl.NumberFormat((CURRENCIES[code] && CURRENCIES[code].locale) || 'en-US', { style: 'currency', currency: code });
+    return fmtCache[code].format(n);
+  } catch (e) { return code + ' ' + n.toFixed(2); }
+}
+function fmtNum(n) { return (Math.round(n * 1000) / 1000).toString(); }
+function pctLabel(n) { return fmtNum(n) + '%'; }
+var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function pad2(n) { return (n < 10 ? '0' : '') + n; }
+function isoDate(y, m, d) { return y + '-' + pad2(m) + '-' + pad2(d); }
+function parseISO(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; }
+function formatDate(s) { var p = parseISO(s); return p ? pad2(p.d) + ' ' + MON[p.m - 1] + ' ' + p.y : ''; }
+function addDays(iso, days) { var p = parseISO(iso); if (!p) return ''; var t = new Date(p.y, p.m - 1, p.d + days); return isoDate(t.getFullYear(), t.getMonth() + 1, t.getDate()); }
+/* PURE:END */
+
+var STORE = 'obas-quotation-v1';
+var $ = function (id) { return document.getElementById(id); };
+var form = $('form'), out = $('out'), msg = $('msg'), itemsEl = $('items');
+var uid = 0;
+
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function val(s, ph) { return s ? esc(s) : '<span class="ph">[' + ph + ']</span>'; }
+
+Object.keys(CURRENCIES).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = k + ' – ' + CURRENCIES[k].name; $('currency').appendChild(o); });
+
+function addItem(data) {
+  data = data || {};
+  var id = ++uid, li = document.createElement('li');
+  li.className = 'item';
+  li.innerHTML =
+    '<div class="item-top"><div class="field"><label for="d' + id + '">Description</label><input id="d' + id + '" data-k="desc" maxlength="200"></div>' +
+    '<button type="button" class="btn small remove" aria-label="Remove this item" title="Remove item">✕</button></div>' +
+    '<div class="item-nums">' +
+    '<div class="field"><label for="q' + id + '">Qty</label><input id="q' + id + '" data-k="qty" type="number" inputmode="decimal" min="0" step="any"></div>' +
+    '<div class="field"><label for="u' + id + '">Unit</label><input id="u' + id + '" data-k="unit" maxlength="20" placeholder="hr, m², pcs"></div>' +
+    '<div class="field"><label for="p' + id + '">Unit price</label><input id="p' + id + '" data-k="price" type="number" inputmode="decimal" min="0" step="any"></div>' +
+    '<div class="field amt"><span class="label">Amount</span><output aria-live="off">0.00</output></div></div>';
+  li.querySelector('[data-k="desc"]').value = data.desc || '';
+  li.querySelector('[data-k="qty"]').value = data.qty != null ? data.qty : '1';
+  li.querySelector('[data-k="unit"]').value = data.unit || '';
+  li.querySelector('[data-k="price"]').value = data.price != null ? data.price : '';
+  itemsEl.appendChild(li);
+  return li;
+}
+
+function readItems() {
+  return Array.prototype.map.call(itemsEl.children, function (li) {
+    var g = function (k) { return li.querySelector('[data-k="' + k + '"]').value; };
+    return { desc: g('desc').trim(), qty: g('qty'), unit: g('unit').trim(), price: g('price') };
+  });
+}
+
+function readForm() {
+  return {
+    biz: $('biz').value.trim(), phone: $('phone').value.trim(), email: $('email').value.trim(),
+    client: $('client').value.trim(), qno: $('qno').value.trim(), currency: $('currency').value,
+    qdate: $('qdate').value, valid: $('valid').value, disc: $('disc').value, tax: $('tax').value,
+    taxName: $('taxName').value, depType: $('depType').value, depVal: $('depVal').value, notes: $('notes').value.trim(),
+    items: readItems()
+  };
+}
+
+function render() {
+  var d = readForm(), cur = d.currency, m = function (n) { return esc(formatMoney(n, cur)); };
+  $('depVal').disabled = d.depType === 'none';
+  var c = calcQuote(d.items, d.disc, d.tax, d.depType, d.depVal);
+  Array.prototype.forEach.call(itemsEl.children, function (li, i) { li.querySelector('output').textContent = formatMoney(c.lines[i], cur); });
+
+  var taxLabel = esc(d.taxName) + ' (' + pctLabel(c.taxPct) + ')';
+  var rows = '<div><span>Subtotal</span><span>' + m(c.subtotal) + '</span></div>';
+  if (c.discount) rows += '<div><span>Discount (' + pctLabel(c.discountPct) + ')</span><span>−' + m(c.discount) + '</span></div>';
+  if (c.taxPct) rows += '<div><span>' + taxLabel + '</span><span>' + m(c.tax) + '</span></div>';
+  rows += '<div class="grand"><span>Total</span><span>' + m(c.total) + '</span></div>';
+  if (d.depType !== 'none') rows += '<div><span>Deposit' + (d.depType === 'percent' ? ' (' + pctLabel(clampPct(d.depVal)) + ')' : '') + '</span><span>' + m(c.deposit) + '</span></div><div><span>Balance</span><span>' + m(c.balance) + '</span></div>';
+  $('totals').innerHTML = rows;
+
+  var shown = d.items.map(function (it, i) { return { it: it, amt: c.lines[i] }; }).filter(function (x) { return x.it.desc || num(x.it.price) > 0; });
+  var contact = [d.phone, d.email].filter(Boolean).map(esc).join(' · ');
+  var h = '<div class="q-head"><div><p class="q-biz">' + val(d.biz, 'Your business name') + '</p>' + (contact ? '<div class="q-contact">' + contact + '</div>' : '') + '</div>' +
+    '<div><p class="q-title">QUOTATION</p><table class="q-meta"><tbody>' +
+    '<tr><th scope="row">Quote no.</th><td>' + val(d.qno, 'No.') + '</td></tr>' +
+    '<tr><th scope="row">Date</th><td>' + (d.qdate ? esc(formatDate(d.qdate)) : '<span class="ph">[Date]</span>') + '</td></tr>' +
+    (d.valid ? '<tr><th scope="row">Valid until</th><td>' + esc(formatDate(d.valid)) + '</td></tr>' : '') +
+    '</tbody></table></div></div>' +
+    '<div class="q-to"><div class="lbl">Prepared for</div><div class="who">' + val(d.client, 'Client name') + '</div></div>' +
+    '<table class="q-items"><thead><tr><th class="idx">#</th><th>Description</th><th class="n">Qty</th><th>Unit</th><th class="n">Unit price</th><th class="n">Amount</th></tr></thead><tbody>';
+  if (!shown.length) h += '<tr><td class="idx">1</td><td><span class="ph">[Item description]</span></td><td class="n">1</td><td></td><td class="n">' + m(0) + '</td><td class="n">' + m(0) + '</td></tr>';
+  shown.forEach(function (x, i) {
+    h += '<tr><td class="idx">' + (i + 1) + '</td><td>' + val(x.it.desc, 'Item description') + '</td><td class="n">' + esc(fmtNum(num(x.it.qty))) + '</td><td>' + esc(x.it.unit) + '</td><td class="n">' + m(num(x.it.price)) + '</td><td class="n">' + m(x.amt) + '</td></tr>';
+  });
+  h += '</tbody></table><table class="q-totals"><tbody><tr><th scope="row">Subtotal</th><td>' + m(c.subtotal) + '</td></tr>';
+  if (c.discount) h += '<tr><th scope="row">Discount (' + pctLabel(c.discountPct) + ')</th><td>−' + m(c.discount) + '</td></tr>';
+  if (c.taxPct) h += '<tr><th scope="row">' + taxLabel + '</th><td>' + m(c.tax) + '</td></tr>';
+  h += '<tr class="grand"><th scope="row">Total</th><td>' + m(c.total) + '</td></tr>';
+  if (d.depType !== 'none') h += '<tr class="dep"><th scope="row">Deposit due' + (d.depType === 'percent' ? ' (' + pctLabel(clampPct(d.depVal)) + ')' : '') + '</th><td>' + m(c.deposit) + '</td></tr><tr><th scope="row">Balance</th><td>' + m(c.balance) + '</td></tr>';
+  h += '</tbody></table>';
+  if (d.notes) h += '<div class="q-notes"><h4>Notes and terms</h4><p>' + esc(d.notes) + '</p></div>';
+  h += '<div class="q-sign"><div>For ' + (d.biz ? esc(d.biz) : 'the business') + ' – signature and date</div><div>Accepted by client – signature and date</div></div>';
+  out.innerHTML = h;
+  return { d: d, c: c, shown: shown };
+}
+function clampPct(v) { return clamp(num(v), 0, 100); }
+
+function save() {
+  try {
+    var d = readForm();
+    localStorage.setItem(STORE, JSON.stringify(d));
+  } catch (e) { /* storage unavailable */ }
+}
+function defaults() {
+  form.reset();
+  itemsEl.innerHTML = '';
+  var t = new Date(), today = isoDate(t.getFullYear(), t.getMonth() + 1, t.getDate());
+  $('qdate').value = today; $('valid').value = addDays(today, 30);
+  $('qno').value = 'Q-' + t.getFullYear() + '-001';
+  $('currency').value = 'USD';
+  addItem(); addItem();
+}
+function load() {
+  try {
+    var d = JSON.parse(localStorage.getItem(STORE) || 'null');
+    if (!d) return;
+    ['biz', 'phone', 'email', 'client', 'qno', 'currency', 'qdate', 'valid', 'disc', 'tax', 'taxName', 'depType', 'depVal', 'notes'].forEach(function (k) { if (d[k] != null) $(k).value = d[k]; });
+    if (Array.isArray(d.items) && d.items.length) { itemsEl.innerHTML = ''; d.items.slice(0, 200).forEach(function (it) { addItem(it); }); }
+  } catch (e) { /* ignore */ }
+}
+
+var saveTimer;
+function changed() { msg.textContent = ''; render(); clearTimeout(saveTimer); saveTimer = setTimeout(save, 300); }
+form.addEventListener('input', changed);
+form.addEventListener('change', changed);
+form.addEventListener('submit', function (e) { e.preventDefault(); });
+itemsEl.addEventListener('click', function (e) {
+  var b = e.target.closest('.remove');
+  if (!b) return;
+  var li = b.closest('.item');
+  if (itemsEl.children.length === 1) { Array.prototype.forEach.call(li.querySelectorAll('input'), function (i) { i.value = i.dataset.k === 'qty' ? '1' : ''; }); }
+  else { var next = li.nextElementSibling || li.previousElementSibling; li.remove(); if (next) next.querySelector('input').focus(); }
+  changed();
+});
+$('addItem').addEventListener('click', function () { var li = addItem(); li.querySelector('input').focus(); changed(); });
+
+Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+  b.addEventListener('click', function () {
+    var st = render();
+    if (!st.d.biz) { msg.textContent = 'Please add your business name.'; $('biz').focus(); return; }
+    if (!st.d.client) { msg.textContent = 'Please add the client name.'; $('client').focus(); return; }
+    if (!st.shown.length) { msg.textContent = 'Please add at least one line item.'; itemsEl.querySelector('input').focus(); return; }
+    msg.textContent = '';
+    window.print();
+  });
+});
+$('clear').addEventListener('click', function () {
+  if (!confirm('Clear the whole quote and the saved copy in this browser?')) return;
+  try { localStorage.removeItem(STORE); } catch (e) { /* ignore */ }
+  defaults(); msg.textContent = ''; render();
+});
+
+defaults();
+load();
+render();
+})();
+</script>
+</body>
+</html>

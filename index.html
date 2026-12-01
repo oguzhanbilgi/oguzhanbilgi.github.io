@@ -1,19 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ObAppStudio</title>
-  <meta name="description" content="ObAppStudio — offline-first mobile tools for contractors, landlords and private sellers." />
-  <link rel="canonical" href="https://oguzhanbilgi.github.io/obappstudio-legal/" />
-  <meta http-equiv="refresh" content="0; url=/obappstudio-legal/" />
-  <style>
-    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
-           background: #070b14; color: #f8fafc; font-family: -apple-system, Roboto, 'Segoe UI', Arial, sans-serif; }
-    a { color: #93c5fd; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ObAppStudio – Free Rent Receipt, Quotation &amp; Inspection Tools</title>
+<meta name="description" content="ObAppStudio makes small offline-first Android apps for landlords, contractors and inspectors, plus free browser tools for rent receipts, quotations and inspection checklists.">
+<link rel="canonical" href="https://oguzhanbilgi.github.io/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ObAppStudio">
+<meta property="og:title" content="ObAppStudio – free business tools and Android apps">
+<meta property="og:description" content="Free rent receipt generator, quotation maker and inspection checklist, plus the RentLedger, VeloQuote and VeloReport Android apps.">
+<meta property="og:url" content="https://oguzhanbilgi.github.io/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ObAppStudio",
+  "url": "https://oguzhanbilgi.github.io/",
+  "email": "oguzhanbilgidev@gmail.com"
+}
+</script>
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--text:#14171c;--muted:#5b6472;--border:#d9dee5;--accent:#2563eb;--accent-ink:#fff;--radius:12px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--surface:#161b22;--text:#e6e9ee;--muted:#9aa4b2;--border:#2e3742;--accent:#60a5fa;--accent-ink:#06152b}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+header{padding:32px 0 8px}
+h1{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.2;margin:0 0 8px}
+.lede{color:var(--muted);margin:0;max-width:68ch}
+h2{font-size:1.25rem;margin:32px 0 12px}
+.grid{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:640px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:6px;border-top:4px solid var(--c)}
+.card h3{font-size:1.05rem;margin:0}
+.card p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.card a.go{font-weight:600;text-decoration:none;margin-top:6px}
+.card a.go:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;align-self:flex-start;margin-top:8px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:15px;border-radius:10px;padding:9px 14px;min-height:44px;text-decoration:none}
+.rent{--c:#0f766e}.quote{--c:#2563eb}.report{--c:#c2410c}
+.legal{margin-top:28px;font-size:15px}
+footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 0 32px;font-size:14px;color:var(--muted)}
+footer p{margin:4px 0}
+</style>
 </head>
 <body>
-  <p>ObAppStudio apps, privacy policies and terms: <a href="/obappstudio-legal/">oguzhanbilgi.github.io/obappstudio-legal</a></p>
+<div class="wrap">
+  <header>
+    <h1>ObAppStudio</h1>
+    <p class="lede">We make small, offline-first Android apps for landlords, contractors and inspectors, and free browser tools you can use right now. No account needed.</p>
+  </header>
+
+  <main>
+    <h2>Free tools</h2>
+    <div class="grid">
+      <section class="card rent">
+        <h3>Rent Receipt Generator</h3>
+        <p>Printable rent receipts with amount in words and optional landlord PAN, one per month for a whole year.</p>
+        <a class="go" href="/rent-receipt-generator/">Make rent receipts &rarr;</a>
+      </section>
+      <section class="card quote">
+        <h3>Quotation Maker</h3>
+        <p>Quotations and estimates with line items, discount, tax / VAT / GST, deposit and live totals.</p>
+        <a class="go" href="/quotation-maker/">Make a quotation &rarr;</a>
+      </section>
+      <section class="card report">
+        <h3>Inspection Checklist</h3>
+        <p>Ready checklists for snag lists, cleaning, fire safety, equipment, kitchen hygiene and safety walks.</p>
+        <a class="go" href="/inspection-checklist/">Start a checklist &rarr;</a>
+      </section>
+    </div>
+
+    <h2>Android apps</h2>
+    <div class="grid">
+      <section class="card rent">
+        <h3>RentLedger</h3>
+        <p>Rent tracker for landlords: tenants and payments, rent reminders, WhatsApp messages and PDF rent receipts.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobilefactory.rentledger&amp;referrer=utm_source%3Dweb%26utm_medium%3Dhub">Get it on Google Play</a>
+      </section>
+      <section class="card quote">
+        <h3>VeloQuote</h3>
+        <p>Estimate and quote maker for contractors and trades, with saved items, job photos, client signature and PDF.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobilefactory.veloquote&amp;referrer=utm_source%3Dweb%26utm_medium%3Dhub">Get it on Google Play</a>
+      </section>
+      <section class="card report">
+        <h3>VeloReport</h3>
+        <p>Photo inspection reports and snag lists: checklist, photos per item, signatures and a PDF report.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.mobilefactory.veloreport&amp;referrer=utm_source%3Dweb%26utm_medium%3Dhub">Get it on Google Play</a>
+      </section>
+    </div>
+
+    <p class="legal">Privacy policies and terms for all our apps: <a href="/obappstudio-legal/">oguzhanbilgi.github.io/obappstudio-legal</a></p>
+  </main>
+
+  <footer>
+    <p>This site uses no cookies, analytics or trackers.</p>
+    <p>Contact: <a href="mailto:oguzhanbilgidev@gmail.com">oguzhanbilgidev@gmail.com</a> · © 2026 ObAppStudio</p>
+  </footer>
+</div>
 </body>
 </html>
