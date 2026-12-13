@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snag List Template – Punch List &amp; Handover Inspection Checklist</title>
+<meta name="description" content="Free snag list and punch list template for handover inspections, grouped by trade: walls, doors and windows, flooring, electrical, plumbing, joinery, external. Print a PDF.">
+<link rel="canonical" href="https://oguzhanbilgi.github.io/inspection-checklist/snag-list/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#c2410c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ObAppStudio">
+<meta property="og:title" content="Snag List Template – Free Punch List for Handover">
+<meta property="og:description" content="27 handover checks grouped by trade. Mark OK / Snag / N/A, note the room and defect, set a fix-by date and print the snag list. Nothing is uploaded.">
+<meta property="og:url" content="https://oguzhanbilgi.github.io/inspection-checklist/snag-list/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Snag List and Punch List Maker",
+  "url": "https://oguzhanbilgi.github.io/inspection-checklist/snag-list/",
+  "description": "Free browser tool with a snag list / punch list template for handover inspections, grouped by trade, that prints a list of snags to fix.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "browserRequirements": "Requires JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ObAppStudio",
+    "url": "https://oguzhanbilgi.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a snag and a defect?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A snag is usually a small, visible finishing fault found around handover, such as a paint mark or a sticking door. A defect is often used for anything that does not meet the specification, including bigger problems that appear later. In practice the two words overlap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who should do the snagging inspection?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The client or buyer can do it with a checklist like this one, and some hire an independent snagging inspector, especially for new-build homes. Many contractors also do their own snag check before inviting the client."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should a snag list be done?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When the work is finished and the rooms are clean enough to see the surfaces, before you accept handover. Then again after the contractor says the snags are fixed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use this as a punch list for a commercial fit-out?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Edit the checks to match your rooms or trades, mark what does not apply as N/A, and add your own, for example data points, signage or ceiling tiles."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I show the contractor where each snag is?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Write the room and exact spot in the note, like Kitchen, left of the hob. For photos, the VeloReport Android app adds several photos per item and lets you draw arrows and circles on them before sending the PDF."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--surface-2:#eef1f4;--text:#14171c;--muted:#5b6472;--border:#d9dee5;--accent:#c2410c;--accent-ink:#fff;--accent-soft:#fdf0e8;--danger:#b42318;--ok:#067647;--ok-soft:#dcfae6;--bad-soft:#fee4e2;--na-soft:#eaecf0;--radius:12px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--surface:#161b22;--surface-2:#202833;--text:#e6e9ee;--muted:#9aa4b2;--border:#2e3742;--accent:#fb923c;--accent-ink:#2a1203;--accent-soft:#2f1d10;--danger:#f97066;--ok:#47cd89;--ok-soft:#0f2e1e;--bad-soft:#3a1714;--na-soft:#272e38}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.topbar{background:var(--surface);border-bottom:1px solid var(--border)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--text);text-decoration:none}
+.topnav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.topnav a{color:var(--muted);text-decoration:none}
+.topnav a:hover{color:var(--accent)}
+h1{font-size:clamp(1.55rem,4.6vw,2.15rem);line-height:1.2;margin:18px 0 6px}
+.lede{margin:0 0 6px;color:var(--muted);max-width:72ch}
+.privacy{display:flex;gap:6px;align-items:flex-start;font-size:13px;color:var(--muted);margin:0 0 14px}
+.privacy svg{flex:none;margin-top:2px}
+.tool{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.tool{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.preview-col{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
+.grid2{display:grid;gap:10px 12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:520px){.grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.full{grid-column:1/-1}
+label,.label{font-size:14px;font-weight:600}
+.hint{font-size:12.5px;color:var(--muted);font-weight:400}
+input,select,textarea{font:inherit;font-size:16px;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:64px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.check{display:flex;align-items:flex-start;gap:8px;font-size:14px;font-weight:400;margin:6px 0}
+.check input{width:18px;height:18px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+.btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font:inherit;font-size:15px;font-weight:600;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.msg{color:var(--danger);font-size:14px;margin:8px 0 0;min-height:1.2em}
+.tally{font-size:14px;color:var(--muted);margin:0 0 8px}
+.ci-list{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:10px}
+.ci{border:1px solid var(--border);border-radius:10px;padding:10px;background:var(--bg)}
+.ci-top{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.ci-text{flex:1;min-height:44px;line-height:1.35;resize:vertical}
+.ci-num{flex:none;width:26px;font-weight:700;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.ci-del{flex:none;min-width:44px;padding:6px 10px}
+.ci-bottom{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:560px){.ci-bottom{grid-template-columns:auto minmax(0,1fr);align-items:center}}
+.seg{display:inline-flex;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface)}
+.seg label{position:relative;margin:0;font-weight:600}
+.seg input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;justify-content:center;min-width:64px;min-height:42px;padding:0 12px;cursor:pointer;font-size:14px;border-right:1px solid var(--border)}
+.seg label:last-child span{border-right:0}
+.seg input:focus-visible+span{outline:2px solid var(--accent);outline-offset:-3px}
+.seg input[value="ok"]:checked+span{background:var(--ok-soft);color:var(--ok)}
+.seg input[value="issue"]:checked+span{background:var(--bad-soft);color:var(--danger)}
+.seg input[value="na"]:checked+span{background:var(--na-soft);color:var(--text)}
+.add-row{display:flex;gap:8px}
+.add-row input{flex:1}
+.preview-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.preview-head h2{font-size:1.05rem;margin:0}
+.paper{background:#fff;color:#111;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 1px rgba(0,0,0,.06);padding:20px;font-size:13.5px;line-height:1.45;overflow-x:auto}
+@media (max-width:480px){.paper{padding:14px}}
+.cta{background:var(--accent-soft);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin:16px 0 0}
+.cta h2{font-size:1.15rem;margin:0 0 6px;line-height:1.3}
+.cta p{margin:0 0 8px}
+.cta ul{margin:6px 0 12px;padding-left:20px}
+.cta li{margin:3px 0}
+.fine{font-size:13px;color:var(--muted)}
+.content{max-width:760px;margin:36px auto 0}
+.content h2{font-size:1.35rem;line-height:1.3;margin:30px 0 8px}
+.content h3{font-size:1.05rem;margin:20px 0 4px}
+.content p{margin:0 0 12px}
+.content li{margin:4px 0}
+.sample{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;font-size:15px;margin:0 0 12px}
+.sample ol{margin:6px 0 0;padding-left:20px}
+.end-cta{max-width:760px;margin:28px auto 0}
+.site-footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 0 32px;font-size:14px;color:var(--muted)}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
+.site-footer p{margin:4px 0}
+/* report document */
+.rp-title{font-size:20px;font-weight:800;margin:0 0 8px;border-bottom:2px solid #111;padding-bottom:8px}
+.rp-meta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;font-size:12.5px;margin:0 0 12px}
+.rp-meta div{overflow-wrap:anywhere}
+.rp-meta b{color:#555;font-weight:600;margin-right:4px}
+.rp-sum{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;font-size:12.5px}
+.rp-sum span{border:1px solid #ccc;border-radius:999px;padding:2px 10px}
+.rp-sum .s-ok{background:#dcfae6;border-color:#a6e9c0}
+.rp-sum .s-issue{background:#fee4e2;border-color:#f6b2ab}
+.rp-att{border:1.5px solid #b42318;border-radius:6px;padding:10px 12px;margin:0 0 14px;break-inside:avoid;page-break-inside:avoid}
+.rp-att.none{border-color:#067647}
+.rp-att h3{font-size:14px;margin:0 0 6px;color:#b42318}
+.rp-att.none h3{color:#067647}
+.rp-att ol{margin:0;padding-left:20px}
+.rp-att li{margin:2px 0}
+.rp-att p{margin:4px 0 0;font-size:12.5px;color:#444}
+.rp-items{width:100%;border-collapse:collapse;font-size:12.5px}
+.rp-items th{background:#eef1f4;text-align:left;padding:5px 6px;border-bottom:1px solid #bbb}
+.rp-items td{padding:5px 6px;border-bottom:1px solid #e2e2e2;vertical-align:top;overflow-wrap:anywhere}
+.rp-items .idx{width:26px;color:#666}
+.rp-items .res{width:64px;font-weight:700;white-space:nowrap}
+.r-ok{color:#067647}.r-issue{color:#b42318}.r-na{color:#555}.r-open{color:#999;font-weight:400}
+.rp-comments{margin-top:14px;font-size:12.5px}
+.rp-comments h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:#555;margin:0 0 4px}
+.rp-comments p{margin:0;white-space:pre-wrap}
+.rp-sign{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px;font-size:11.5px;color:#333;break-inside:avoid;page-break-inside:avoid}
+.rp-sign div{border-top:1px solid #111;padding-top:4px}
+.ph{color:#9aa0a6}
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:#fff!important;color:#000!important}
+  .no-print{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .tool{display:block}
+  .preview-col{border:0!important;padding:0!important;background:none!important;position:static!important;max-height:none!important;overflow:visible!important}
+  .paper{box-shadow:none;border-radius:0;padding:0;overflow:visible;font-size:12.5px}
+  .rp-items tr{break-inside:avoid;page-break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+.crumbs{font-size:13px;color:var(--muted);margin:14px 0 0}
+.crumbs a{color:var(--muted)}
+.notice{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--danger);border-radius:8px;padding:10px 14px;font-size:14px;margin:0 0 14px;max-width:72ch}
+.add-row{flex-wrap:wrap}
+.add-row input{flex:1 1 170px;min-width:0}
+.add-row select{flex:1 1 100%}
+.ci-sec{margin:0 0 6px;font-size:12.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.ci-sec[hidden]{display:none}
+.more{max-width:760px;margin:28px auto 0}
+.more h2{font-size:1.2rem;margin:0 0 8px}
+.more ul{margin:0;padding-left:20px}
+.more li{margin:4px 0}
+.rp-meta .wide{grid-column:1/-1}
+.rp-status{border:1.5px solid #067647;background:#dcfae6;color:#05603a;border-radius:6px;padding:6px 10px;margin:0 0 10px;font-weight:700;font-size:13px}
+.rp-status.st-warn{border-color:#b54708;background:#fef0c7;color:#93370d}
+.rp-status.st-stop{border-color:#b42318;background:#fee4e2;color:#b42318}
+.rp-sum .s-score{background:#eef1f4;font-weight:700}
+.rp-secname{color:#666;font-size:11.5px}
+.rp-items tr.sec td{background:#f6f7f9;font-weight:700;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;color:#333;padding-top:7px;border-bottom:1px solid #bbb}
+@media print{.rp-items tr.sec{break-after:avoid;page-break-after:avoid}}
+</style>
+</head>
+<body>
+<header class="topbar no-print">
+  <div class="wrap">
+    <a class="brand" href="/">ObAppStudio</a>
+    <nav class="topnav" aria-label="Free tools">
+      <a href="/rent-receipt-generator/">Rent receipts</a>
+      <a href="/quotation-maker/">Quotations</a>
+      <a href="/inspection-checklist/" aria-current="page">Inspection checklists</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="no-print">
+    <p class="crumbs"><a href="/inspection-checklist/">Inspection checklists</a> › Snag list</p>
+    <h1>Snag List Template (Punch List for Handover)</h1>
+    <p class="lede">A handover inspection checklist for new homes, renovations and fit-outs, grouped by trade. Mark each check OK, Snag or N/A, write the room and the defect, and print a snag list for the contractor with a fix-by date.</p>
+    <p class="privacy"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Private: everything stays in your browser. No sign-up, no cookies, no analytics or trackers. Your checklist is kept in this browser's local storage until you press Clear.</span></p>
+    <noscript><p class="msg">This tool needs JavaScript to build the checklist.</p></noscript>
+  </div>
+
+  <section class="tool" aria-label="Snag list">
+    <form id="form" class="panel no-print" autocomplete="off" novalidate>
+      <fieldset>
+        <legend>Report details</legend>
+        <div class="grid2">
+          <div class="field full"><label for="title">Report title</label><input id="title" name="title" maxlength="120"></div>
+          <div class="field full"><label for="site">Property / unit</label><input id="site" name="site" maxlength="160" placeholder="e.g. Flat 4, 18 Mill Road"></div>
+          <div class="field"><label for="stage">Inspection <span class="hint">(optional)</span></label><select id="stage" name="stage"><option value="Pre-handover inspection">Pre-handover inspection</option><option value="Re-inspection">Re-inspection</option><option value="End of defects period">End of defects period</option></select></div>
+          <div class="field"><label for="contractor">Contractor <span class="hint">(optional)</span></label><input id="contractor" name="contractor" maxlength="160"></div>
+          <div class="field"><label for="client">Client / owner <span class="hint">(optional)</span></label><input id="client" name="client" maxlength="120"></div>
+          <div class="field"><label for="inspector">Inspected by <span class="hint">(optional)</span></label><input id="inspector" name="inspector" maxlength="120"></div>
+          <div class="field"><label for="date">Date</label><input id="date" name="date" type="date" maxlength="160"></div>
+          <div class="field"><label for="fixby">Snags to be fixed by <span class="hint">(optional)</span></label><input id="fixby" name="fixby" type="date" maxlength="160"></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Checklist items</legend>
+        <p class="tally" id="tally" aria-live="polite"></p>
+        <ol class="ci-list" id="list"></ol>
+        <div class="add-row">
+          <label for="addSec" class="label" style="position:absolute;left:-9999px">Section for the new item</label>
+          <select id="addSec" aria-label="Section for the new item"></select>
+          <label for="newItem" class="label" style="position:absolute;left:-9999px">New item</label>
+          <input id="newItem" maxlength="200" placeholder="Add a snag check, e.g. Loft hatch closes flush">
+          <button type="button" class="btn small" id="addItem">Add</button>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn small" id="allOk">Mark unchecked as OK</button>
+          <button type="button" class="btn small" id="resetRes">Reset results</button>
+          <button type="button" class="btn small" id="restore">Restore default items</button>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Finish</legend>
+        <div class="field"><label for="comments">General comments <span class="hint">(optional)</span></label><textarea id="comments" name="comments" rows="3" maxlength="2000"></textarea></div>
+        <label class="check"><input type="checkbox" id="sign" name="sign" checked> Add signature lines for the inspector and the contractor</label>
+      </fieldset>
+
+      <div class="actions">
+        <button type="button" class="btn primary" data-print><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print / Save as PDF</button>
+        <button type="button" class="btn" id="clear">Clear</button>
+      </div>
+      <p class="msg" id="msg" role="alert"></p>
+    </form>
+
+    <section class="panel preview-col" aria-labelledby="previewTitle">
+      <div class="preview-head no-print">
+        <h2 id="previewTitle">Report preview</h2>
+        <button type="button" class="btn small primary" data-print>Print / Save as PDF</button>
+      </div>
+      <div id="out" class="paper"></div>
+      <aside class="cta no-print" aria-label="VeloReport app">
+        <h2>Show the contractor exactly where each snag is</h2>
+        <p>VeloReport is our Android app for snag lists and photo reports: several photos per item, arrows and circles drawn on the photo, signatures on screen and a PDF you share from site.</p>
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mobilefactory.veloreport&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dchecklist_snag_list"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Get it on Google Play</a>
+      </aside>
+    </section>
+  </section>
+
+  <article class="content no-print">
+    <h2>What this snag list covers</h2>
+    <p>Use it for the final walk-round of a new-build home, a renovation, a flat or an office fit-out, before the client accepts the work. The 27 checks are grouped by trade (walls and ceilings, doors and windows, flooring, electrical, plumbing, joinery and external works), so each snag can go straight to the painter, carpenter, electrician, plumber or tiler who has to fix it.</p>
+
+    <h2>How to do a snagging inspection</h2>
+    <ol>
+      <li>Take a torch. Light shone low along a wall or floor shows bumps, patchy paint and lifted edges.</li>
+      <li>Go room by room in the same order: ceiling, walls, windows, doors, floor, then fittings. Open, close, switch on and run everything that moves or uses power or water.</li>
+      <li>Write the room and the exact spot in the note for every snag.</li>
+      <li>Agree a fix-by date with the contractor and add it to the report.</li>
+      <li>Re-inspect: change Inspection to Re-inspection, mark fixed snags OK and print a fresh list.</li>
+    </ol>
+
+    <h2>Snag list, punch list or handover checklist?</h2>
+    <p>They are the same idea. "Snag list" is the usual term in the UK, Ireland, Australia and the Gulf; "punch list" is used in the US. A handover inspection checklist is the walk-round before the keys are handed over. Many building contracts also have a defects period after handover, and the End of defects period option is for that last check.</p>
+
+    <h2>Sample snag write-up</h2>
+    <div class="sample">
+      <p style="margin:0"><strong>Pre-handover inspection – Flat 4, 18 Mill Road</strong> · 27 checks · 22 OK · 3 Snag · 2 N/A</p>
+      <ol>
+        <li>Doors open and close freely – <em>Bedroom 2: door rubs on the frame at the top corner. Ease and repaint the edge.</em></li>
+        <li>Paint even – <em>Living room, wall behind the TV: patchy finish over filled holes. Sand and apply another coat.</em></li>
+        <li>Shower does not leak – <em>En-suite: silicone missing at the left corner of the tray. Reseal.</em></li>
+      </ol>
+    </div>
+    <p>Room, defect and fix on one line means the contractor can price and plan the work without a second visit.</p>
+
+    <h2>Frequently asked questions</h2>
+    <h3>What is the difference between a snag and a defect?</h3>
+    <p>A snag is usually a small, visible finishing fault found around handover, such as a paint mark or a sticking door. A defect is often used for anything that does not meet the specification, including bigger problems that appear later. In practice the two words overlap.</p>
+    <h3>Who should do the snagging inspection?</h3>
+    <p>The client or buyer can do it with a checklist like this one, and some hire an independent snagging inspector, especially for new-build homes. Many contractors also do their own snag check before inviting the client.</p>
+    <h3>When should a snag list be done?</h3>
+    <p>When the work is finished and the rooms are clean enough to see the surfaces, before you accept handover. Then again after the contractor says the snags are fixed.</p>
+    <h3>Can I use this as a punch list for a commercial fit-out?</h3>
+    <p>Yes. Edit the checks to match your rooms or trades, mark what does not apply as N/A, and add your own, for example data points, signage or ceiling tiles.</p>
+    <h3>How do I show the contractor where each snag is?</h3>
+    <p>Write the room and exact spot in the note, like Kitchen, left of the hob. For photos, the VeloReport Android app adds several photos per item and lets you draw arrows and circles on them before sending the PDF.</p>
+  </article>
+
+  <nav class="more no-print" aria-label="More checklists">
+    <h2>More checklists</h2>
+    <ul>
+      <li><a href="/inspection-checklist/">All inspection checklist templates</a> – the main tool, with a safety walk and a blank checklist</li>
+      <li><a href="/inspection-checklist/cleaning/">Cleaning inspection checklist</a> – janitorial and office cleaning checks with a cleaning score</li>
+      <li><a href="/inspection-checklist/fire-safety/">Fire safety inspection checklist</a> – exits, extinguishers, alarms and records for offices</li>
+      <li><a href="/inspection-checklist/kitchen-hygiene/">Kitchen hygiene checklist</a> – restaurant kitchen check with temperature readings</li>
+      <li><a href="/inspection-checklist/equipment/">Equipment inspection checklist</a> – daily pre-use form with equipment ID and status</li>
+    </ul>
+  </nav>
+
+  <aside class="cta end-cta no-print" aria-label="VeloReport app for Android">
+    <h2>VeloReport: snag lists and punch lists with photos</h2>
+    <p>For builders, fit-out teams, property managers and buyers checking a new home, VeloReport for Android works offline and without an account:</p>
+    <ul>
+      <li>Ready-made snag / punch list, or your own templates with a section for each room or trade</li>
+      <li>OK / Issue / N/A, a note and several photos for every check; up to 100 photos per report</li>
+      <li>Mark up photos with arrows, circles, freehand lines and short labels</li>
+      <li>Duplicate the report for the re-inspection and mark the fixed snags OK</li>
+      <li>Inspector and client signatures drawn on screen</li>
+      <li>PDF with the items needing attention and 1, 2, 4 or 6 photos per page; share by WhatsApp, email or Drive</li>
+    </ul>
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mobilefactory.veloreport&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Dchecklist_snag_list"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Get it on Google Play</a>
+    <p class="fine">Free to download. Unlimited reports and 3 free PDF exports; free PDFs carry a small VeloReport mark and ads are shown. Pro is a one-time purchase.</p>
+  </aside>
+</main>
+
+<footer class="site-footer no-print">
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="/">ObAppStudio home</a>
+      <a href="/inspection-checklist/">Free inspection checklist</a>
+      <a href="/rent-receipt-generator/">Free rent receipt generator</a>
+      <a href="/quotation-maker/">Free quotation maker</a>
+      <a href="https://oguzhanbilgi.github.io/obappstudio-legal/veloreport-privacy.html">VeloReport privacy policy</a>
+    </nav>
+    <p>Contact: <a href="mailto:oguzhanbilgidev@gmail.com">oguzhanbilgidev@gmail.com</a></p>
+    <p>© 2026 ObAppStudio. Checklists are general guides, not professional advice.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+'use strict';
+var CFG = {"title": "Snag List – Handover Inspection", "labels": {"ok": "OK", "issue": "Snag", "na": "N/A"}, "attention": "Snags to fix", "noneText": "No snags recorded", "notePh": "Room and defect, e.g. Bedroom 2: door rubs on frame", "commentsTitle": "General comments", "sign": ["Inspected by", "Contractor"], "signField": "inspector", "score": "", "other": "Other checks", "sections": [{"name": "Walls and ceilings", "items": ["Plaster flat, no cracks, holes or nail pops", "Paint even with full coverage, no runs, drips or patchy areas", "Cutting-in neat at ceilings, corners and around sockets", "Ceilings free of stains, cracks and marks"]}, {"name": "Doors and windows", "items": ["Doors open and close freely, do not rub or swing on their own", "Handles, locks and latches work; all keys handed over", "Door frames and stops secure, gaps even", "Windows open, close and lock; restrictors work where fitted", "Glass free of scratches and chips; seals and sealant complete"]}, {"name": "Flooring", "items": ["Tiles level, none cracked, hollow or loose; grout complete", "Wood, laminate or vinyl undamaged, no gaps or lifting at edges", "Carpet tight, seams hidden, door bars secure"]}, {"name": "Electrical", "items": ["Every socket works; face plates straight and undamaged", "Switches and light fittings work in every room", "Extractor fans work in kitchen and bathrooms", "Smoke and heat alarms fitted; test buttons work"]}, {"name": "Plumbing", "items": ["Taps run hot and cold the right way round, no drips", "Sinks, basins and bath drain quickly, no leaks underneath", "WC flushes, refills and stops; seat fixed firmly", "Shower does not leak; screen and tray sealed", "Radiators or heating warm up, no leaks at valves"]}, {"name": "Joinery", "items": ["Kitchen units level; doors and drawers aligned and closing smoothly", "Worktop joints tight, edges sealed, no chips", "Skirting, architraves and wardrobes complete; nail holes filled and painted"]}, {"name": "External", "items": ["Gutters and downpipes fixed, no leaks", "Paths, steps and paving level, no trip edges", "Fences, gates and outside doors work; building waste removed"]}], "store": "obas-checklist-snag-list-v1", "fields": [{"id": "site", "label": "Property / unit", "short": "Property", "type": "text", "req": true, "wide": true}, {"id": "stage", "label": "Inspection", "short": "Inspection", "type": "select"}, {"id": "contractor", "label": "Contractor", "short": "Contractor", "type": "text"}, {"id": "client", "label": "Client / owner", "short": "Client", "type": "text"}, {"id": "inspector", "label": "Inspected by", "short": "Inspected by", "type": "text"}, {"id": "date", "label": "Date", "type": "date", "today": true}, {"id": "fixby", "label": "Snags to be fixed by", "short": "Fix by", "type": "date"}]};
+/* PURE:START */
+/* items: [{text, sec, status: '' | 'ok' | 'issue' | 'na', note}] */
+function defaultItems(cfg) {
+  var out = [];
+  cfg.sections.forEach(function (s) { s.items.forEach(function (t) { out.push({ text: t, sec: s.name, status: '', note: '' }); }); });
+  return out;
+}
+function summarize(items) {
+  var s = { total: 0, ok: 0, issue: 0, na: 0, open: 0, attention: [], score: null };
+  items.forEach(function (it, i) {
+    if (!String(it.text || '').trim()) return;
+    s.total++;
+    if (it.status === 'ok') s.ok++;
+    else if (it.status === 'issue') { s.issue++; s.attention.push({ n: i + 1, text: it.text.trim(), sec: it.sec || '', note: String(it.note || '').trim() }); }
+    else if (it.status === 'na') s.na++;
+    else s.open++;
+  });
+  if (s.ok + s.issue) s.score = Math.round(s.ok * 100 / (s.ok + s.issue));
+  return s;
+}
+var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function pad2(n) { return (n < 10 ? '0' : '') + n; }
+function isoDate(y, m, d) { return y + '-' + pad2(m) + '-' + pad2(d); }
+function formatDate(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? m[3] + ' ' + MON[+m[2] - 1] + ' ' + m[1] : ''; }
+/* PURE:END */
+
+var LABEL = CFG.labels;
+var $ = function (id) { return document.getElementById(id); };
+var form = $('form'), out = $('out'), msg = $('msg'), list = $('list'), addSec = $('addSec');
+var uid = 0;
+
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function val(s, ph) { return s ? esc(s) : '<span class="ph">[' + esc(ph) + ']</span>'; }
+
+CFG.sections.map(function (s) { return s.name; }).concat([CFG.other]).forEach(function (name) {
+  var o = document.createElement('option'); o.value = name; o.textContent = name; addSec.appendChild(o);
+});
+
+function addRow(item, after) {
+  item = item || {};
+  var id = ++uid, li = document.createElement('li');
+  li.className = 'ci';
+  li.setAttribute('data-sec', item.sec || CFG.other);
+  var seg = ['ok', 'issue', 'na'].map(function (v) {
+    return '<label><input type="radio" name="s' + id + '" value="' + v + '"' + (item.status === v ? ' checked' : '') + '><span>' + esc(LABEL[v]) + '</span></label>';
+  }).join('');
+  li.innerHTML = '<p class="ci-sec"></p><div class="ci-top"><span class="ci-num" aria-hidden="true"></span>' +
+    '<textarea class="ci-text" rows="2" maxlength="200" aria-label="Checklist item"></textarea>' +
+    '<button type="button" class="btn small ci-del" aria-label="Remove item" title="Remove item">✕</button></div>' +
+    '<div class="ci-bottom"><div class="seg" role="radiogroup" aria-label="Result">' + seg + '</div>' +
+    '<input class="ci-note" maxlength="300" aria-label="Note"></div>';
+  li.querySelector('.ci-text').value = item.text || '';
+  li.querySelector('.ci-note').value = item.note || '';
+  li.querySelector('.ci-note').placeholder = CFG.notePh;
+  if (after) after.insertAdjacentElement('afterend', li);
+  else list.appendChild(li);
+  return li;
+}
+
+function readItems() {
+  return Array.prototype.map.call(list.children, function (li) {
+    var r = li.querySelector('input[type="radio"]:checked');
+    return { text: li.querySelector('.ci-text').value, sec: li.getAttribute('data-sec') || CFG.other, status: r ? r.value : '', note: li.querySelector('.ci-note').value };
+  });
+}
+
+function setItems(items) {
+  list.innerHTML = '';
+  items.slice(0, 300).forEach(function (it) { addRow(it); });
+}
+
+function readForm() {
+  var d = { title: $('title').value.trim(), fields: {}, comments: $('comments').value.trim(), sign: $('sign').checked, items: readItems() };
+  CFG.fields.forEach(function (f) { d.fields[f.id] = $(f.id).value.trim(); });
+  return d;
+}
+
+function fieldHtml(f, v) {
+  if (f.type === 'date') return v ? esc(formatDate(v)) : (f.req || f.today ? '<span class="ph">[' + esc(f.short || f.label) + ']</span>' : '');
+  return val(v, f.short || f.label);
+}
+
+function render() {
+  var d = readForm(), s = summarize(d.items), prev = null;
+  Array.prototype.forEach.call(list.children, function (li, i) {
+    var sec = li.getAttribute('data-sec'), head = li.querySelector('.ci-sec');
+    head.textContent = sec; head.hidden = sec === prev; prev = sec;
+    li.querySelector('.ci-num').textContent = (i + 1) + '.';
+    var ta = li.querySelector('.ci-text');
+    ta.setAttribute('aria-label', 'Item ' + (i + 1) + ', ' + sec);
+    if (ta.scrollHeight > ta.clientHeight + 1) ta.style.height = (ta.scrollHeight + 2) + 'px';
+    li.querySelector('.seg').setAttribute('aria-label', 'Result for item ' + (i + 1));
+    li.querySelector('.ci-note').setAttribute('aria-label', 'Note for item ' + (i + 1));
+    li.querySelector('.ci-del').setAttribute('aria-label', 'Remove item ' + (i + 1));
+  });
+  $('tally').textContent = s.total + ' items · ' + s.ok + ' ' + LABEL.ok + ' · ' + s.issue + ' ' + LABEL.issue + ' · ' + s.na + ' N/A · ' + s.open + ' not checked' +
+    (CFG.score && s.score !== null ? ' · score ' + s.score + '%' : '');
+
+  var h = '<p class="rp-title">' + val(d.title, 'Report title') + '</p>';
+  CFG.fields.forEach(function (f) {
+    if (!f.banner || !d.fields[f.id]) return;
+    var cls = 'st-' + (f.banner[d.fields[f.id]] || 'ok');
+    h += '<div class="rp-status ' + cls + '">' + esc(f.short || f.label) + ': ' + esc(d.fields[f.id]) + '</div>';
+  });
+  h += '<div class="rp-meta">';
+  CFG.fields.forEach(function (f) {
+    if (f.banner) return;
+    var v = d.fields[f.id];
+    if (!v && !f.req && !f.today) return;
+    h += '<div' + (f.wide ? ' class="wide"' : '') + '><b>' + esc(f.short || f.label) + ':</b>' + fieldHtml(f, v) + '</div>';
+  });
+  h += '</div><div class="rp-sum"><span>' + s.total + ' items</span><span class="s-ok">' + s.ok + ' ' + esc(LABEL.ok) + '</span><span class="s-issue">' + s.issue + ' ' + esc(LABEL.issue) + '</span><span>' + s.na + ' N/A</span>' +
+    (s.open ? '<span>' + s.open + ' not checked</span>' : '') +
+    (CFG.score && s.score !== null ? '<span class="s-score">' + esc(CFG.score) + ' ' + s.score + '%</span>' : '') + '</div>';
+  if (s.issue) {
+    h += '<section class="rp-att"><h3>' + esc(CFG.attention) + ' (' + s.issue + ')</h3><ol>' + s.attention.map(function (a) {
+      return '<li><strong>#' + a.n + '</strong> ' + esc(a.text) + ' <span class="rp-secname">(' + esc(a.sec) + ')</span>' + (a.note ? ' – <em>' + esc(a.note) + '</em>' : '') + '</li>';
+    }).join('') + '</ol>' + (s.open ? '<p>' + s.open + (s.open === 1 ? ' item was' : ' items were') + ' not checked.</p>' : '') + '</section>';
+  } else {
+    h += '<section class="rp-att none"><h3>' + esc(CFG.attention) + ': none</h3><p>' + esc(CFG.noneText) + (s.open ? '; ' + s.open + (s.open === 1 ? ' item was' : ' items were') + ' not checked.' : '.') + '</p></section>';
+  }
+  h += '<table class="rp-items"><thead><tr><th class="idx">#</th><th>Item</th><th class="res">Result</th><th>Note</th></tr></thead><tbody>';
+  var rows = 0, last = null;
+  d.items.forEach(function (it, i) {
+    if (!it.text.trim()) return;
+    if (it.sec !== last) { h += '<tr class="sec"><td colspan="4">' + esc(it.sec) + '</td></tr>'; last = it.sec; }
+    rows++;
+    var res = it.status ? '<span class="r-' + it.status + '">' + esc(LABEL[it.status]) + '</span>' : '<span class="r-open">—</span>';
+    h += '<tr><td class="idx">' + (i + 1) + '</td><td>' + esc(it.text.trim()) + '</td><td class="res">' + res + '</td><td>' + esc(it.note.trim()) + '</td></tr>';
+  });
+  if (!rows) h += '<tr><td class="idx">1</td><td><span class="ph">[Add checklist items]</span></td><td class="res"></td><td></td></tr>';
+  h += '</tbody></table>';
+  if (d.comments) h += '<div class="rp-comments"><h3>' + esc(CFG.commentsTitle) + '</h3><p>' + esc(d.comments) + '</p></div>';
+  if (d.sign) {
+    var who = d.fields[CFG.signField];
+    h += '<div class="rp-sign"><div>' + esc(CFG.sign[0]) + (who ? ': ' + esc(who) : '') + ' – signature and date</div><div>' + esc(CFG.sign[1]) + ' – signature and date</div></div>';
+  }
+  out.innerHTML = h;
+  return { d: d, s: s };
+}
+
+function save() {
+  try { localStorage.setItem(CFG.store, JSON.stringify({ d: readForm() })); } catch (e) { /* storage unavailable */ }
+}
+function load() {
+  try {
+    var o = JSON.parse(localStorage.getItem(CFG.store) || 'null');
+    if (!o || !o.d) return false;
+    var d = o.d;
+    if (d.title != null) $('title').value = d.title;
+    if (d.comments != null) $('comments').value = d.comments;
+    $('sign').checked = d.sign !== false;
+    CFG.fields.forEach(function (f) { if (d.fields && d.fields[f.id] != null) $(f.id).value = d.fields[f.id]; });
+    if (Array.isArray(d.items)) setItems(d.items);
+    return true;
+  } catch (e) { return false; }
+}
+function defaults() {
+  form.reset();
+  var t = new Date();
+  CFG.fields.forEach(function (f) { if (f.today) $(f.id).value = isoDate(t.getFullYear(), t.getMonth() + 1, t.getDate()); });
+  $('title').value = CFG.title;
+  setItems(defaultItems(CFG));
+}
+
+var saveTimer;
+function changed() { msg.textContent = ''; render(); clearTimeout(saveTimer); saveTimer = setTimeout(save, 300); }
+form.addEventListener('input', function (e) {
+  if (e.target.id === 'newItem' || e.target === addSec) return;
+  changed();
+});
+form.addEventListener('submit', function (e) { e.preventDefault(); });
+list.addEventListener('click', function (e) {
+  var b = e.target.closest('.ci-del');
+  if (!b) return;
+  var li = b.closest('.ci'), next = li.nextElementSibling || li.previousElementSibling;
+  li.remove();
+  if (next) next.querySelector('.ci-text').focus(); else $('newItem').focus();
+  changed();
+});
+function addFromInput() {
+  var v = $('newItem').value.trim();
+  if (!v) { $('newItem').focus(); return; }
+  var sec = addSec.value, lastOfSec = null;
+  Array.prototype.forEach.call(list.children, function (li) { if (li.getAttribute('data-sec') === sec) lastOfSec = li; });
+  addRow({ text: v, sec: sec }, lastOfSec);
+  $('newItem').value = ''; $('newItem').focus(); changed();
+}
+$('addItem').addEventListener('click', addFromInput);
+$('newItem').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); addFromInput(); } });
+$('allOk').addEventListener('click', function () {
+  Array.prototype.forEach.call(list.children, function (li) { if (!li.querySelector('input[type="radio"]:checked') && li.querySelector('.ci-text').value.trim()) li.querySelector('input[value="ok"]').checked = true; });
+  changed();
+});
+$('resetRes').addEventListener('click', function () {
+  if (!confirm('Clear all results and notes?')) return;
+  Array.prototype.forEach.call(list.querySelectorAll('input[type="radio"]'), function (r) { r.checked = false; });
+  Array.prototype.forEach.call(list.querySelectorAll('.ci-note'), function (n) { n.value = ''; });
+  changed();
+});
+$('restore').addEventListener('click', function () {
+  if (!confirm('Replace the current items with the default checklist? Your results and notes will be lost.')) return;
+  setItems(defaultItems(CFG)); changed();
+});
+Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+  b.addEventListener('click', function () {
+    var st = render();
+    if (!st.s.total) { msg.textContent = 'Please add at least one checklist item.'; $('newItem').focus(); return; }
+    for (var i = 0; i < CFG.fields.length; i++) {
+      var f = CFG.fields[i];
+      if (f.req && !st.d.fields[f.id]) { msg.textContent = 'Please fill in: ' + (f.short || f.label) + '.'; $(f.id).focus(); return; }
+    }
+    msg.textContent = '';
+    window.print();
+  });
+});
+$('clear').addEventListener('click', function () {
+  if (!confirm('Clear the whole report and the saved copy in this browser?')) return;
+  try { localStorage.removeItem(CFG.store); } catch (e) { /* ignore */ }
+  defaults(); render();
+});
+
+defaults();
+load();
+render();
+})();
+</script>
+</body>
+</html>
