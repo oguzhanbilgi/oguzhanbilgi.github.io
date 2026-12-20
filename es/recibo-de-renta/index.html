@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recibo de Renta para Llenar e Imprimir Gratis (PDF)</title>
+<meta name="description" content="Llena un recibo de renta o arrendamiento gratis y guárdalo en PDF. Importe con letra, mantenimiento aparte y los 12 recibos del año de una vez. Sin registro.">
+<link rel="canonical" href="https://oguzhanbilgi.github.io/es/recibo-de-renta/">
+<link rel="alternate" hreflang="en" href="https://oguzhanbilgi.github.io/rent-receipt-generator/">
+<link rel="alternate" hreflang="tr" href="https://oguzhanbilgi.github.io/tr/kira-makbuzu/">
+<link rel="alternate" hreflang="es" href="https://oguzhanbilgi.github.io/es/recibo-de-renta/">
+<link rel="alternate" hreflang="pt" href="https://oguzhanbilgi.github.io/pt/recibo-de-aluguel/">
+<link rel="alternate" hreflang="x-default" href="https://oguzhanbilgi.github.io/rent-receipt-generator/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ObAppStudio">
+<meta property="og:title" content="Recibo de Renta para Llenar e Imprimir Gratis (PDF)">
+<meta property="og:description" content="Llena un recibo de renta o arrendamiento gratis y guárdalo en PDF. Importe con letra, mantenimiento aparte y los 12 recibos del año de una vez. Sin registro.">
+<meta property="og:url" content="https://oguzhanbilgi.github.io/es/recibo-de-renta/">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebApplication", "name": "Recibo de renta para llenar e imprimir", "url": "https://oguzhanbilgi.github.io/es/recibo-de-renta/", "description": "Llena un recibo de renta o arrendamiento gratis y guárdalo en PDF. Importe con letra, mantenimiento aparte y los 12 recibos del año de una vez. Sin registro.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"}, "publisher": {"@type": "Organization", "name": "ObAppStudio", "url": "https://oguzhanbilgi.github.io/"}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Este generador de recibos de renta es gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. No pide registro ni pone marca de agua. Funciona en tu navegador y nada de lo que escribes se sube a internet."}}, {"@type": "Question", "name": "¿Cómo guardo el recibo en PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Pulsa Imprimir / Guardar PDF y elige Guardar como PDF como impresora. En un teléfono Android, abre el menú del navegador, elige Compartir o Imprimir y después Guardar como PDF."}}, {"@type": "Question", "name": "¿Quién firma el recibo de renta?", "acceptedAnswer": {"@type": "Answer", "text": "Lo firma quien recibe el dinero: el arrendador o la persona que cobra en su nombre."}}, {"@type": "Question", "name": "¿Sirve como recibo de alquiler o de arriendo?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Renta, alquiler y arriendo son nombres del mismo pago según el país. Puedes elegir entre 13 monedas, como peso mexicano, colombiano, argentino y chileno, sol, quetzal, dólar y euro."}}, {"@type": "Question", "name": "¿Este recibo es una factura o un CFDI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es un comprobante simple de pago. Para efectos fiscales necesitas el comprobante que pida la autoridad de tu país."}}, {"@type": "Question", "name": "¿Puedo separar el mantenimiento de la renta?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Llena el campo Mantenimiento y el recibo mostrará la renta, el mantenimiento y el total en líneas distintas."}}]}
+</script>
+<style>
+:root{--bg:#f6f7f9;--surface:#fff;--surface-2:#eef1f4;--text:#14171c;--muted:#5b6472;--border:#d9dee5;--accent:#0f766e;--accent-ink:#fff;--accent-soft:#e7f4f2;--danger:#b42318;--radius:12px;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--surface:#161b22;--surface-2:#202833;--text:#e6e9ee;--muted:#9aa4b2;--border:#2e3742;--accent:#2dd4bf;--accent-ink:#04201d;--accent-soft:#11302c;--danger:#f97066}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+.topbar{background:var(--surface);border-bottom:1px solid var(--border)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;flex-wrap:wrap}
+.brand{font-weight:700;color:var(--text);text-decoration:none}
+.topnav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px}
+.topnav a{color:var(--muted);text-decoration:none}
+.topnav a:hover{color:var(--accent)}
+h1{font-size:clamp(1.55rem,4.6vw,2.15rem);line-height:1.2;margin:18px 0 6px}
+.lede{margin:0 0 6px;color:var(--muted);max-width:72ch}
+.privacy{display:flex;gap:6px;align-items:flex-start;font-size:13px;color:var(--muted);margin:0 0 14px}
+.privacy svg{flex:none;margin-top:2px}
+.tool{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:960px){.tool{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}.preview-col{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+fieldset{border:0;padding:0;margin:0 0 16px;min-width:0}
+legend{font-weight:700;font-size:15px;padding:0;margin-bottom:8px}
+.grid2{display:grid;gap:10px 12px;grid-template-columns:minmax(0,1fr)}
+@media (min-width:520px){.grid2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.full{grid-column:1/-1}
+label,.label{font-size:14px;font-weight:600}
+.hint{font-size:12.5px;color:var(--muted);font-weight:400}
+input,select,textarea{font:inherit;font-size:16px;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:9px 10px;width:100%;min-height:44px}
+textarea{min-height:64px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.pair{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:8px}
+.check{display:flex;align-items:flex-start;gap:8px;font-size:14px;font-weight:400;margin:6px 0}
+.check input{width:18px;height:18px;min-height:0;margin:2px 0 0;flex:none;accent-color:var(--accent)}
+.radios{display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:10px}
+.btn{appearance:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--border);background:var(--surface-2);color:var(--text);font:inherit;font-size:15px;font-weight:600;border-radius:10px;padding:10px 16px;min-height:44px;cursor:pointer;text-decoration:none}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:transparent}
+.btn.small{min-height:36px;padding:6px 12px;font-size:14px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.msg{color:var(--danger);font-size:14px;margin:8px 0 0;min-height:1.2em}
+.preview-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.preview-head h2{font-size:1.05rem;margin:0}
+.count{font-size:13px;color:var(--muted);font-weight:400}
+.paper{background:#fff;color:#111;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 1px rgba(0,0,0,.06);padding:18px;font-size:14px;line-height:1.5;overflow-x:auto}
+@media (max-width:480px){.paper{padding:14px}}
+.cta{background:var(--accent-soft);border:1px solid var(--border);border-radius:var(--radius);padding:18px;margin:16px 0 0}
+.cta h2{font-size:1.15rem;margin:0 0 6px;line-height:1.3}
+.cta p{margin:0 0 8px}
+.cta ul{margin:6px 0 12px;padding-left:20px}
+.cta li{margin:3px 0}
+.fine{font-size:13px;color:var(--muted)}
+.content{max-width:760px;margin:36px auto 0}
+.content h2{font-size:1.35rem;line-height:1.3;margin:30px 0 8px}
+.content h3{font-size:1.05rem;margin:20px 0 4px}
+.content p{margin:0 0 12px}
+.content li{margin:4px 0}
+.sample{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--accent);border-radius:8px;padding:14px 16px;font-size:15px;margin:0 0 12px}
+.note{font-size:14px;color:var(--muted);border-top:1px solid var(--border);padding-top:12px;margin-top:24px}
+.end-cta{max-width:760px;margin:28px auto 0}
+.site-footer{border-top:1px solid var(--border);margin-top:40px;padding:20px 0 32px;font-size:14px;color:var(--muted)}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:8px}
+.site-footer p{margin:4px 0}
+/* receipt */
+.receipt{border:1.5px solid #222;border-radius:6px;padding:16px 18px;margin:0 0 14px;break-inside:avoid;page-break-inside:avoid}
+.receipt:last-child{margin-bottom:0}
+.r-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid #bbb;padding-bottom:8px;margin-bottom:10px}
+.r-head h3{font-size:19px;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.r-meta{text-align:right;font-size:12.5px;line-height:1.45}
+.r-body{margin:0 0 10px}
+.r-words{margin:0 0 10px;font-size:13px}
+.r-table{width:100%;border-collapse:collapse;font-size:12.5px}
+.r-table th{text-align:left;color:#555;font-weight:600;width:36%;padding:3px 8px 3px 0;border-bottom:1px dotted #ccc;vertical-align:top}
+.r-table td{padding:3px 0;border-bottom:1px dotted #ccc;vertical-align:top;overflow-wrap:anywhere}
+.r-sign{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:18px}
+.stamp{width:78px;height:78px;border:1px dashed #888;font-size:10px;color:#666;display:flex;align-items:center;justify-content:center;text-align:center;padding:4px}
+.sig{margin-left:auto;min-width:190px;text-align:center;font-size:12px}
+.sig .line{border-top:1px solid #222;padding-top:4px;margin-top:34px}
+.ph{color:#9aa0a6}
+.one-per-page .receipt{break-after:page;page-break-after:always}
+.one-per-page .receipt:last-child{break-after:auto;page-break-after:auto}
+@media print{
+  @page{size:A4;margin:12mm}
+  html,body{background:#fff!important;color:#000!important}
+  .no-print{display:none!important}
+  .wrap{max-width:none;padding:0}
+  .tool{display:block}
+  .preview-col{border:0!important;padding:0!important;background:none!important;position:static!important;max-height:none!important;overflow:visible!important}
+  .paper{box-shadow:none;border-radius:0;padding:0;overflow:visible}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<header class="topbar no-print"><div class="wrap">
+  <a class="brand" href="/">ObAppStudio</a>
+  <nav class="topnav" aria-label="Herramientas gratis"><a href="/es/recibo-de-renta/" aria-current="page">Recibo de renta</a><a href="/es/cotizacion/">Cotización</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="no-print">
+    <h1>Recibo de renta para llenar e imprimir</h1>
+    <p class="lede">Llena el formulario, revisa la vista previa e imprime o guarda en PDF. Sirve para un recibo de renta, alquiler o arriendo de casa, departamento, cuarto o local.</p>
+    <p class="privacy"><span>Privado: todo se queda en tu navegador. Sin registro, cookies, analítica ni rastreadores. Lo que escribes se guarda solo en este navegador hasta que pulses Borrar.</span></p>
+    <noscript><p class="msg">Esta herramienta necesita JavaScript.</p></noscript>
+  </div>
+
+  <section class="tool" aria-label="Recibo de renta para llenar e imprimir">
+    <form id="form" class="panel no-print" autocomplete="off" novalidate>
+      <fieldset>
+        <legend>Inquilino, arrendador e inmueble</legend>
+        <div class="grid2">
+          <div class="field"><label for="tenant">Nombre del inquilino</label><input id="tenant" name="tenant" maxlength="120" placeholder="p. ej. Laura Gómez"></div>
+          <div class="field"><label for="landlord">Nombre del arrendador</label><input id="landlord" name="landlord" maxlength="120" placeholder="p. ej. Carlos Rivera"></div>
+          <div class="field"><label for="taxid">RFC, NIT, RUT o DNI (opcional)</label><input id="taxid" name="taxid" maxlength="30" spellcheck="false"><span class="hint">Del arrendador. Déjalo vacío si no lo necesitas.</span></div>
+          <div class="field full"><label for="address">Dirección del inmueble</label><textarea id="address" name="address" rows="2" maxlength="300" placeholder="Calle, número, colonia o barrio, ciudad"></textarea></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Renta y pago</legend>
+        <div class="grid2">
+          <div class="field"><label for="amount">Renta mensual</label><input id="amount" name="amount" inputmode="decimal" maxlength="18" placeholder="p. ej. 8,500"></div>
+          <div class="field"><label for="currency">Moneda</label><select id="currency" name="currency"></select></div>
+          <div class="field"><label for="extra1">Mantenimiento (opcional)</label><input id="extra1" name="extra1" inputmode="decimal" maxlength="18"></div>
+          <div class="field"><label for="extra2">Servicios u otros (opcional)</label><input id="extra2" name="extra2" inputmode="decimal" maxlength="18"></div>
+          <div class="field"><label for="payDate">Fecha de pago</label><input id="payDate" name="payDate" type="date"></div>
+          <div class="field"><label for="method">Forma de pago</label><select id="method" name="method"><option>Transferencia</option><option>Efectivo</option><option>Depósito bancario</option><option>Cheque</option><option>Tarjeta</option><option>Otro</option></select></div>
+          <div class="field full"><label for="ref">Referencia o folio del pago (opcional)</label><input id="ref" name="ref" maxlength="60"></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Periodo de renta</legend>
+        <div class="radios" role="radiogroup" aria-label="Periodo de renta">
+          <label class="check"><input type="radio" name="mode" value="single" checked> Un mes</label>
+          <label class="check"><input type="radio" name="mode" value="range"> Varios meses (un recibo por mes)</label>
+        </div>
+        <div class="grid2">
+          <div class="field" role="group" aria-labelledby="fromLbl"><span id="fromLbl" class="label">Mes de renta</span>
+            <div class="pair"><select id="fromM" name="fromM" aria-label="Mes"></select><input id="fromY" name="fromY" type="number" inputmode="numeric" min="2000" max="2100" aria-label="Año"></div></div>
+          <div class="field" id="toWrap" role="group" aria-labelledby="toLbl" hidden><span id="toLbl" class="label">Último mes</span>
+            <div class="pair"><select id="toM" name="toM" aria-label="Mes"></select><input id="toY" name="toY" type="number" inputmode="numeric" min="2000" max="2100" aria-label="Año"></div></div>
+        </div>
+        <label class="check" id="sameDayWrap" hidden><input type="checkbox" id="sameDay" name="sameDay" checked> Fechar cada recibo el mismo día de su mes (usa el día de la fecha de pago)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Opciones del recibo</legend>
+        <div class="grid2">
+          <div class="field"><label for="prefix">Prefijo del número de recibo</label><input id="prefix" name="prefix" maxlength="20" value="R-"></div>
+          <div class="field"><label for="start">Primer número de recibo</label><input id="start" name="start" type="number" inputmode="numeric" min="1" step="1" value="1"></div>
+        </div>
+        <label class="check"><input type="checkbox" id="sign" name="sign" checked> Agregar línea de firma del arrendador</label>
+        <label class="check"><input type="checkbox" id="perPage" name="perPage"> Imprimir cada recibo en su propia página</label>
+      </fieldset>
+      <div class="actions">
+        <button type="button" class="btn primary" data-print>Imprimir / Guardar PDF</button>
+        <button type="button" class="btn" id="clear">Borrar</button>
+      </div>
+      <p class="msg" id="msg" role="alert"></p>
+    </form>
+    <section class="panel preview-col" aria-labelledby="previewTitle">
+      <div class="preview-head no-print">
+        <h2 id="previewTitle">Vista previa <span class="count" id="count"></span></h2>
+        <button type="button" class="btn small primary" data-print>Imprimir / Guardar PDF</button>
+      </div>
+      <div id="out" class="paper" aria-live="polite"></div>
+      <aside class="cta no-print" aria-label="RentLedger">
+        <h2>¿Haces recibos cada mes?</h2>
+        <p>RentLedger es nuestra app para Android en español. Registra inquilinos y pagos, mira quién debe la renta y envía el recibo en PDF por WhatsApp.</p>
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mobilefactory.rentledger&amp;hl=es-419&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Des_recibo_renta">Descargar en Google Play</a>
+      </aside>
+    </section>
+  </section>
+
+  <article class="content no-print">
+    <h2>Qué debe llevar un recibo de renta</h2>
+    <p>El recibo de renta es la constancia de que el arrendador recibió el pago. Para que sea claro, incluye:</p>
+    <ul>
+      <li><strong>Número de recibo y fecha</strong> – un número consecutivo ayuda a encontrarlo después.</li>
+      <li><strong>Nombre del inquilino y del arrendador</strong> – como aparecen en el contrato.</li>
+      <li><strong>Dirección del inmueble</strong> – con número interior, si lo hay.</li>
+      <li><strong>Periodo que se paga</strong> – el mes exacto evita discusiones sobre qué renta quedó pendiente.</li>
+      <li><strong>Importe con número y con letra</strong> – la cantidad con letra es más difícil de alterar.</li>
+      <li><strong>Mantenimiento y servicios aparte</strong> – así se ve qué parte es renta y qué parte no.</li>
+      <li><strong>Forma de pago y firma</strong> – con la referencia de la transferencia, si existe.</li>
+    </ul>
+    <h2>Ejemplo de recibo de renta</h2>
+    <div class="sample">
+      <p><strong>RECIBO DE RENTA</strong> · N.º R-001 · Fecha: 05/01/2027</p>
+      <p>Recibí de <strong>Laura Gómez</strong> la cantidad de <strong>$8,500.00</strong> (Ocho mil quinientos pesos 00/100 M.N.) por concepto de renta correspondiente a <strong>enero de 2027</strong> del inmueble ubicado en Av. Juárez 120, int. 3, Puebla.</p>
+      <p style="margin:0">Forma de pago: transferencia. Arrendador: Carlos Rivera. Firma: ____________________</p>
+    </div>
+    <h2>Recibo de renta en México: lo que conviene saber</h2>
+    <p>En la Ciudad de México, el artículo 2448 E del Código Civil obliga al arrendador a entregar un recibo por cada mensualidad pagada. Si no entrega recibos durante más de tres meses, se entiende que la renta fue pagada, salvo prueba en contrario. En otros estados y países las reglas cambian, así que revisa las de tu localidad.</p>
+    <p>Este recibo es un comprobante simple entre las partes. <strong>No es un CFDI</strong> ni una factura electrónica: si necesitas deducir la renta o declararla, pide o emite el comprobante fiscal que corresponda.</p>
+    <h2>Cómo hacer los 12 recibos del año</h2>
+    <p>Elige <strong>Varios meses</strong>, selecciona de enero a diciembre y tendrás doce recibos numerados en un solo PDF. Si la renta subió a mitad de año, haz dos grupos: uno con la renta anterior y otro con la nueva.</p>
+    <h2>Preguntas frecuentes</h2>
+    <h3>¿Este generador de recibos de renta es gratis?</h3>
+    <p>Sí. No pide registro ni pone marca de agua. Funciona en tu navegador y nada de lo que escribes se sube a internet.</p>
+    <h3>¿Cómo guardo el recibo en PDF?</h3>
+    <p>Pulsa Imprimir / Guardar PDF y elige Guardar como PDF como impresora. En un teléfono Android, abre el menú del navegador, elige Compartir o Imprimir y después Guardar como PDF.</p>
+    <h3>¿Quién firma el recibo de renta?</h3>
+    <p>Lo firma quien recibe el dinero: el arrendador o la persona que cobra en su nombre.</p>
+    <h3>¿Sirve como recibo de alquiler o de arriendo?</h3>
+    <p>Sí. Renta, alquiler y arriendo son nombres del mismo pago según el país. Puedes elegir entre 13 monedas, como peso mexicano, colombiano, argentino y chileno, sol, quetzal, dólar y euro.</p>
+    <h3>¿Este recibo es una factura o un CFDI?</h3>
+    <p>No. Es un comprobante simple de pago. Para efectos fiscales necesitas el comprobante que pida la autoridad de tu país.</p>
+    <h3>¿Puedo separar el mantenimiento de la renta?</h3>
+    <p>Sí. Llena el campo Mantenimiento y el recibo mostrará la renta, el mantenimiento y el total en líneas distintas.</p>
+    <p class="note">Esta página es una guía general y una herramienta gratuita de formato. No es asesoría legal ni fiscal. Quien prepara el recibo es responsable de su contenido.</p>
+  </article>
+
+  <aside class="cta end-cta no-print" aria-label="RentLedger">
+    <h2>RentLedger: control de rentas y recibos en tu teléfono</h2>
+    <p>Si cobras renta cada mes, RentLedger reúne todo en un solo lugar:</p>
+    <ul>
+      <li>Renta esperada, cobrada y pendiente, con los atrasos en la pantalla principal</li>
+      <li>Recordatorios un día antes, el día de pago y 3 días después si sigue pendiente</li>
+      <li>Mensajes de WhatsApp listos para que tú los envíes: recordatorio y confirmación de pago</li>
+      <li>Recibos A4 en PDF con número consecutivo, importe con letra y firmas</li>
+      <li>Gastos por propiedad y resumen anual de ingresos y gastos en PDF o CSV</li>
+      <li>Sin cuenta: los datos se quedan en tu teléfono</li>
+    </ul>
+    <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.mobilefactory.rentledger&amp;hl=es-419&amp;referrer=utm_source%3Dweb%26utm_medium%3Dseo%26utm_campaign%3Des_recibo_renta">Descargar en Google Play</a>
+    <p class="fine">Descarga gratuita. La versión gratis muestra anuncios e incluye hasta 2 propiedades y 3 PDF; Pro quita esos límites.</p>
+  </aside>
+</main>
+
+<footer class="site-footer no-print"><div class="wrap">
+  <nav aria-label="Herramientas gratis"><a href="/es/cotizacion/">Cotización</a><a href="/obappstudio-legal/rentledger-privacy.html">RentLedger política de privacidad</a></nav>
+  <p>Otros idiomas: <a href="https://oguzhanbilgi.github.io/rent-receipt-generator/" hreflang="en" lang="en">English</a> · <a href="https://oguzhanbilgi.github.io/tr/kira-makbuzu/" hreflang="tr" lang="tr">Türkçe</a> · <a href="https://oguzhanbilgi.github.io/pt/recibo-de-aluguel/" hreflang="pt" lang="pt">Português</a></p>
+  <p>Contacto: <a href="mailto:oguzhanbilgidev@gmail.com">oguzhanbilgidev@gmail.com</a> · © 2026 ObAppStudio</p>
+</div></footer>
+
+<script>
+(function () {
+'use strict';
+var L = {"locale": "es-MX", "store": "obas-recibo-renta-v1", "dateSep": "/", "defaultCurrency": "MXN", "currencies": {"MXN": {"name": "Peso mexicano", "locale": "es-MX", "one": "peso", "major": "pesos"}, "COP": {"name": "Peso colombiano", "locale": "es-CO", "one": "peso", "major": "pesos"}, "ARS": {"name": "Peso argentino", "locale": "es-AR", "one": "peso", "major": "pesos"}, "CLP": {"name": "Peso chileno", "locale": "es-CL", "one": "peso", "major": "pesos"}, "PEN": {"name": "Sol peruano", "locale": "es-PE", "one": "sol", "major": "soles"}, "USD": {"name": "Dólar estadounidense", "locale": "es-US", "one": "dólar", "major": "dólares"}, "EUR": {"name": "Euro", "locale": "es-ES", "one": "euro", "major": "euros"}, "GTQ": {"name": "Quetzal", "locale": "es-GT", "one": "quetzal", "major": "quetzales"}, "DOP": {"name": "Peso dominicano", "locale": "es-DO", "one": "peso", "major": "pesos"}, "CRC": {"name": "Colón costarricense", "locale": "es-CR", "one": "colón", "major": "colones"}, "BOB": {"name": "Boliviano", "locale": "es-BO", "one": "boliviano", "major": "bolivianos"}, "UYU": {"name": "Peso uruguayo", "locale": "es-UY", "one": "peso", "major": "pesos"}, "HNL": {"name": "Lempira", "locale": "es-HN", "one": "lempira", "major": "lempiras"}}, "months": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"], "title": "Recibo de renta", "no": "Recibo n.º", "date": "Fecha:", "body": "Recibí de {tenant} la cantidad de {money} por concepto de renta correspondiente a {period} del inmueble ubicado en {address}.", "words": "Importe con letra:", "periodLbl": "Periodo", "rent": "Renta", "extra1": "Mantenimiento", "extra2": "Servicios u otros", "total": "Total", "method": "Forma de pago", "tenant": "Inquilino", "landlord": "Arrendador", "taxid": "Identificación fiscal", "address": "Dirección del inmueble", "signature": "Firma del arrendador", "period": "{m} de {y}", "phAmount": "Importe", "firstMonth": "Primer mes", "oneMonth": "Mes de renta", "count1": "{n} recibo", "countN": "{n} recibos", "errYear": "Escribe un año entre 2000 y 2100.", "errOrder": "El último mes no puede ser anterior al primero.", "errMax": "Elige hasta 24 meses a la vez.", "errNumber": "Escribe el importe solo con números, por ejemplo 8,500 u 8,500.50.", "missing": "Faltan estos datos:", "confirmClear": "¿Borrar todos los campos y la copia guardada en este navegador?"};
+/* PURE:START */
+function cap(s) { return s.charAt(0).toLocaleUpperCase(L.locale) + s.slice(1); }
+/* "12.500", "12,500", "12500,50", "1.250.000,5" */
+function parseMoney(s) {
+  s = String(s == null ? '' : s).replace(/[\s\u00a0]/g, '');
+  if (!/^[0-9.,]+$/.test(s) || !/[0-9]/.test(s)) return null;
+  var d = s.lastIndexOf('.'), c = s.lastIndexOf(','), dec = Math.max(d, c);
+  if (dec < 0) return Number(s);
+  var sep = s.charAt(dec), both = d >= 0 && c >= 0, many = s.split(sep).length > 2, tail = s.length - dec - 1;
+  if (many || (!both && tail === 3)) return Number(s.replace(/[.,]/g, ''));
+  return Number(s.slice(0, dec).replace(/[.,]/g, '') + '.' + (s.slice(dec + 1) || '0'));
+}
+function words100(n) {
+  var o = ['', 'un', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce', 'trece', 'catorce', 'quince', 'dieciséis', 'diecisiete', 'dieciocho', 'diecinueve', 'veinte', 'veintiún', 'veintidós', 'veintitrés', 'veinticuatro', 'veinticinco', 'veintiséis', 'veintisiete', 'veintiocho', 'veintinueve'];
+  var t = ['', '', '', 'treinta', 'cuarenta', 'cincuenta', 'sesenta', 'setenta', 'ochenta', 'noventa'];
+  return n < 30 ? o[n] : t[Math.floor(n / 10)] + (n % 10 ? ' y ' + o[n % 10] : '');
+}
+function words1000(n) {
+  if (n === 100) return 'cien';
+  var h = ['', 'ciento', 'doscientos', 'trescientos', 'cuatrocientos', 'quinientos', 'seiscientos', 'setecientos', 'ochocientos', 'novecientos'];
+  return [h[Math.floor(n / 100)], words100(n % 100)].filter(Boolean).join(' ');
+}
+function below1e6(n) { var k = Math.floor(n / 1e3), r = n % 1e3; return [k ? (k > 1 ? words1000(k) + ' ' : '') + 'mil' : '', r ? words1000(r) : ''].filter(Boolean).join(' '); }
+function wordsInt(n) {
+  if (!n) return 'cero';
+  var m = Math.floor(n / 1e6), r = n % 1e6;
+  return [m ? (m === 1 ? 'un millón' : below1e6(m) + ' millones') : '', r ? below1e6(r) : ''].filter(Boolean).join(' ');
+}
+function amountInWords(a, code) {
+  var c = L.currencies[code], cents = Math.round(a * 100), major = Math.floor(cents / 100), minor = cents % 100;
+  return cap(wordsInt(major) + (major >= 1e6 && major % 1e6 === 0 ? ' de' : '') + ' ' + (major === 1 ? c.one : c.major) + ' ' + (code === 'MXN' ? '' : 'con ') + pad2(minor) + '/100' + (code === 'MXN' ? ' M.N.' : ''));
+}
+function pad2(n) { return (n < 10 ? '0' : '') + n; }
+function isoDate(y, m, d) { return y + '-' + pad2(m) + '-' + pad2(d); }
+function parseISO(s) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ''); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; }
+function formatDate(s) { var p = parseISO(s); return p ? [pad2(p.d), pad2(p.m), p.y].join(L.dateSep) : ''; }
+function daysInMonth(y, m) { return new Date(y, m, 0).getDate(); }
+var fmtCache = {};
+function formatMoney(n, code) {
+  var whole = (code === 'CLP' || code === 'COP') && n % 1 === 0;
+  if (whole) return new Intl.NumberFormat(L.currencies[code].locale, { style: 'currency', currency: code, minimumFractionDigits: 0, maximumFractionDigits: 0 }).format(n);
+  if (!fmtCache[code]) fmtCache[code] = new Intl.NumberFormat(L.currencies[code].locale || L.locale, { style: 'currency', currency: code, minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return fmtCache[code].format(n);
+}
+/* PURE:END */
+var MAX_MONTHS = 24, STORE = L.store;
+var $ = function (id) { return document.getElementById(id); };
+var form = $('form'), out = $('out'), msg = $('msg');
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function val(s, ph) { return s ? esc(s) : '<span class="ph">[' + esc(ph) + ']</span>'; }
+function tpl(s, o) { return s.replace(/\{(\w+)\}/g, function (_, k) { return o[k]; }); }
+Object.keys(L.currencies).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = k + ' – ' + L.currencies[k].name; $('currency').appendChild(o); });
+['fromM', 'toM'].forEach(function (id) { L.months.forEach(function (name, i) { var o = document.createElement('option'); o.value = String(i + 1); o.textContent = cap(name); $(id).appendChild(o); }); });
+function defaults() {
+  var t = new Date(), y = t.getFullYear(), m = t.getMonth() + 1;
+  form.reset();
+  $('currency').value = L.defaultCurrency;
+  $('payDate').value = isoDate(y, m, t.getDate());
+  $('fromM').value = String(m); $('fromY').value = String(y);
+  $('toM').value = '12'; $('toY').value = String(y);
+}
+function mode() { var r = form.querySelector('input[name="mode"]:checked'); return r ? r.value : 'single'; }
+function readForm() {
+  var g = function (id) { return $(id).value.trim(); };
+  var d = { tenant: g('tenant'), landlord: g('landlord'), taxid: g('taxid'), address: g('address'), amount: parseMoney(g('amount')), extra1: parseMoney(g('extra1')), extra2: parseMoney(g('extra2')),
+    currency: g('currency'), payDate: g('payDate'), method: g('method'), ref: g('ref'), mode: mode(), fromM: +g('fromM'), fromY: +g('fromY'), toM: +g('toM'), toY: +g('toY'),
+    sameDay: $('sameDay').checked, prefix: $('prefix').value, start: Math.max(1, Math.floor(Number(g('start')) || 1)), sign: $('sign').checked, perPage: $('perPage').checked };
+  d.bad = ['amount', 'extra1', 'extra2'].filter(function (k) { return g(k) && d[k] === null; })[0];
+  d.total = Math.round(((d.amount || 0) + (d.extra1 || 0) + (d.extra2 || 0)) * 100) / 100;
+  return d;
+}
+function periodError(d) {
+  var ok = function (y) { return y >= 2000 && y <= 2100; };
+  if (!ok(d.fromY) || (d.mode === 'range' && !ok(d.toY))) return L.errYear;
+  if (d.mode !== 'range') return '';
+  var n = d.toY * 12 + d.toM - (d.fromY * 12 + d.fromM) + 1;
+  return n < 1 ? L.errOrder : n > MAX_MONTHS ? L.errMax : '';
+}
+function list(d) {
+  var r = [], n = d.mode === 'range' ? d.toY * 12 + d.toM - (d.fromY * 12 + d.fromM) + 1 : 1, pd = parseISO(d.payDate);
+  for (var i = 0; i < n; i++) {
+    var k = d.fromY * 12 + d.fromM - 1 + i, y = Math.floor(k / 12), m = k % 12 + 1, no = String(d.start + i);
+    while (no.length < 3) no = '0' + no;
+    r.push({ no: d.prefix + no, period: tpl(L.period, { m: L.months[m - 1], y: y }), date: d.mode === 'range' && d.sameDay && pd ? isoDate(y, m, Math.min(pd.d, daysInMonth(y, m))) : d.payDate });
+  }
+  return r;
+}
+function receiptHtml(r, d) {
+  var ok = d.amount > 0, ph = function (s) { return '<span class="ph">[' + esc(s) + ']</span>'; };
+  var money = ok ? esc(formatMoney(d.total, d.currency)) : ph(L.phAmount);
+  var row = function (a, b) { return '<tr><th scope="row">' + esc(a) + '</th><td>' + b + '</td></tr>'; };
+  var h = '<article class="receipt"><div class="r-head"><h3>' + esc(L.title) + '</h3><div class="r-meta">' + esc(L.no) + ' <strong>' + esc(r.no) + '</strong><br>' + esc(L.date) + ' ' + (r.date ? esc(formatDate(r.date)) : ph(L.date)) + '</div></div>' +
+    '<p class="r-body">' + tpl(L.body, { tenant: '<strong>' + val(d.tenant, L.tenant) + '</strong>', money: '<strong>' + money + '</strong>', period: '<strong>' + esc(r.period) + '</strong>', address: val(d.address, L.address) }) + '</p>' +
+    '<p class="r-words"><strong>' + esc(L.words) + '</strong> ' + (ok ? esc(amountInWords(d.total, d.currency)) : ph(L.phAmount)) + '</p><table class="r-table"><tbody>' + row(L.periodLbl, esc(r.period));
+  if (ok && (d.extra1 || d.extra2)) {
+    h += row(L.rent, esc(formatMoney(d.amount, d.currency)));
+    if (d.extra1) h += row(L.extra1, esc(formatMoney(d.extra1, d.currency)));
+    if (d.extra2) h += row(L.extra2, esc(formatMoney(d.extra2, d.currency)));
+    h += row(L.total, '<strong>' + money + '</strong>');
+  }
+  h += row(L.method, esc(d.method) + (d.ref ? ' (' + esc(d.ref) + ')' : '')) + row(L.tenant, val(d.tenant, L.tenant)) + row(L.landlord, val(d.landlord, L.landlord)) + (d.taxid ? row(L.taxid, esc(d.taxid)) : '') + '</tbody></table>';
+  if (d.sign) h += '<div class="r-sign"><div></div><div class="sig"><div class="line">' + esc(L.signature) + '</div>' + esc(d.landlord) + '</div></div>';
+  return h + '</article>';
+}
+function render() {
+  var d = readForm(), range = d.mode === 'range', err = periodError(d);
+  $('toWrap').hidden = !range; $('sameDayWrap').hidden = !range;
+  $('fromLbl').textContent = range ? L.firstMonth : L.oneMonth;
+  if (err) { out.innerHTML = '<p class="ph">' + esc(err) + '</p>'; $('count').textContent = ''; return { d: d, err: err }; }
+  var rs = list(d);
+  out.className = 'paper' + (d.perPage ? ' one-per-page' : '');
+  out.innerHTML = rs.map(function (r) { return receiptHtml(r, d); }).join('');
+  $('count').textContent = '(' + tpl(rs.length === 1 ? L.count1 : L.countN, { n: rs.length }) + ')';
+  return { d: d, err: '' };
+}
+function save() {
+  try {
+    var data = {};
+    Array.prototype.forEach.call(form.elements, function (el) { if (!el.name) return; if (el.type === 'radio') { if (el.checked) data[el.name] = el.value; } else data[el.name] = el.type === 'checkbox' ? el.checked : el.value; });
+    localStorage.setItem(STORE, JSON.stringify(data));
+  } catch (e) { /* storage unavailable */ }
+}
+function load() {
+  try {
+    var data = JSON.parse(localStorage.getItem(STORE) || 'null');
+    if (data) Array.prototype.forEach.call(form.elements, function (el) { if (!el.name || !(el.name in data)) return; if (el.type === 'radio') el.checked = data[el.name] === el.value; else if (el.type === 'checkbox') el.checked = !!data[el.name]; else el.value = data[el.name]; });
+  } catch (e) { /* ignore */ }
+}
+function changed(e) {
+  if (e.type === 'change' && e.target.name === 'mode' && mode() === 'range' && $('fromM').value === String(new Date().getMonth() + 1)) $('fromM').value = '1';
+  msg.textContent = ''; render(); save();
+}
+form.addEventListener('input', changed); form.addEventListener('change', changed);
+form.addEventListener('submit', function (e) { e.preventDefault(); });
+Array.prototype.forEach.call(document.querySelectorAll('[data-print]'), function (b) {
+  b.addEventListener('click', function () {
+    var st = render(), d = st.d;
+    if (st.err) { msg.textContent = st.err; return; }
+    if (d.bad) { msg.textContent = L.errNumber; $(d.bad).focus(); return; }
+    var missing = [['tenant', L.tenant, !d.tenant], ['landlord', L.landlord, !d.landlord], ['address', L.address, !d.address], ['amount', L.phAmount, !(d.amount > 0)], ['payDate', L.date.replace(':', ''), !d.payDate]].filter(function (x) { return x[2]; });
+    if (missing.length) { msg.textContent = L.missing + ' ' + missing.map(function (x) { return x[1]; }).join(', ') + '.'; $(missing[0][0]).focus(); return; }
+    msg.textContent = ''; window.print();
+  });
+});
+$('clear').addEventListener('click', function () { if (!confirm(L.confirmClear)) return; try { localStorage.removeItem(STORE); } catch (e) { /* ignore */ } defaults(); msg.textContent = ''; render(); });
+defaults(); load(); render();
+})();
+</script>
+</body>
+</html>
